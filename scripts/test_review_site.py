@@ -116,6 +116,8 @@ class ReviewSiteTests(unittest.TestCase):
         self.assertEqual(filters.count("atrim="), 8)
         self.assertEqual(filters.count("atempo=1.1200"), 2)
         self.assertIn("apad=pad_dur=0.420000", filters)
+        self.assertIn("[3:a]volume=3.0[beat]", filters)
+        self.assertIn("[v][b][beat]amix=inputs=3", filters)
         credits = recut.image_credits(self.stills)
         self.assertIn("No image has been cleared", credits)
         for name, image in self.stills.items():

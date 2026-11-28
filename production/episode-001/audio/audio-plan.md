@@ -11,7 +11,7 @@
 
 ## Revised web recut
 
-The separate web edit removes six process-aside phrases, inserts short pauses at the three cuts and time-stretches the remaining narration and underscore to 1.12×. Its builder adds a new original synthesized 112 BPM electronic beat beneath the voice. The web builder generates a new SRT, VTT, voiceover text and chapter list from the conformed sample-derived timings. The original audio and timing files below remain the source for the older 1080p master. Human listening and a complete caption review are still required.
+The separate web edit removes six process-aside phrases, inserts short pauses at the three cuts and time-stretches the remaining narration and underscore to 1.12×. Its builder adds a new original synthesized 112 BPM electronic beat beneath the voice, with 3× gain on the generated beat before the final limiter so the rhythm is more audible. The web builder generates a new SRT, VTT, voiceover text and chapter list from the conformed sample-derived timings. The original audio and timing files below remain the source for the older 1080p master. Human listening and a complete caption review are still required.
 
 ## Original music and sound effects
 

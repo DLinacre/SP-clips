@@ -134,7 +134,10 @@ def audio_filters(runs: list[dict], speed: float) -> str:
             filters.append(f"[{stream}:a]atrim=start={run['start']:.9f}:end={run['end']:.9f},asetpts=PTS-STARTPTS{pause}[{out}]")
             outputs.append(f"[{out}]")
         filters.append("".join(outputs) + f"concat=n={len(runs)}:v=0:a=1,atempo={speed:.4f}[{name}]")
-    filters.append("[v][b][3:a]amix=inputs=3:duration=longest:dropout_transition=0:normalize=0,"
+    # Bring the new beat forward enough to be heard beneath the narration;
+    # the final limiter still leaves headroom for transient peaks.
+    filters.append("[3:a]volume=3.0[beat]")
+    filters.append("[v][b][beat]amix=inputs=3:duration=longest:dropout_transition=0:normalize=0,"
                    "alimiter=limit=0.89:attack=5:release=50[mix]")
     return ";".join(filters)
 

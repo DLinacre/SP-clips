@@ -11,7 +11,7 @@
 
 ## Local checks
 
-- On 2026-11-28, `bash scripts/build_review_site.sh` generated a 33,350,379-byte MP4: H.264 1280×720 at 30 fps, AAC 48 kHz stereo, approximately 504.63 seconds. A complete video-and-audio decode finished without errors. The local mix measured approximately −17.7 LUFS integrated and −4.3 dB true peak; measurement is not a listening review.
+- On 2026-11-28, `bash scripts/build_review_site.sh` generated a 33,340,502-byte MP4: H.264 1280×720 at 30 fps, AAC 48 kHz stereo, approximately 504.63 seconds. A complete video-and-audio decode finished without errors. The local mix measured approximately −17.6 LUFS integrated and −3.0 dB true peak; measurement is not a listening review.
 - Eleven offline web tests passed with Pillow available, along with research validation and the six older-master mutation tests. The layout check verifies the current titles fit above the caption-safe area. Representative rendered frames were inspected, not every frame.
 - Headless Chromium locally loaded all 119 caption cues and 17 chapters, played the video, sought to a late chapter and matched nine sampled active captions to the conformed script. Desktop (1440 px) and mobile (390 px) layouts had no horizontal overflow; a local range request returned HTTP 206. This is an automated smoke test, not a real-device watch or subjective accessibility review. Hosted playback must be checked separately.
 
