@@ -20,6 +20,18 @@ LIN4CRE research and production for **South Park Secrets & Hidden Details**. The
 
 **Evidence boundary:** research cutoff 2026-11-28 is based on cited sources and selected published stills; it is not a per-link access date. No rights-holder episode, film or game playback, edition or exact footage timecode was independently verified. “CONFIRMED” means confirmed at the explicitly stated still/documentary level, not that a particular current stream was watched. `UNVERIFIED` leads must not be presented as established facts. Only two Visitor records identify rights-holder pages embedding the target image; one raw image failed retrieval. Other public screenshot links are leads, not verified authorized hosting or reuse rights.
 
+## Web review site
+
+The repository also builds a static screening page with a separate 720p web-review transcode. It uses the committed original graphic cards, narration and music; the web version has selectable English captions and chapter links. It is **not** the previously QC'd 1080p review master, and it is not publication-ready. No source-episode footage is included. See the [web review QC notes](production/episode-001/editing/web-review-qc.md) for what was tested and what remains to be reviewed.
+
+```sh
+bash scripts/build_review_site.sh    # downloads imageio-ffmpeg; builds ignored site-build/
+python3 scripts/test_review_site.py # offline manifest, captions and page checks
+npx --yes http-server site-build -p 4173 # optional local preview
+```
+
+The initial Vercel deployment uses a small build bootstrap to download a **pinned commit** from this public repository. The Vercel GitHub connection did not have permission to link this repo, so pushes do **not** automatically update that deployment. To enable Git deployments later, grant the Vercel integration access to `DLinacre/SP-clips`, link the project, set its build command to `bash scripts/build_review_site.sh` and output directory to `site-build`. The review project has Vercel authentication protection, so viewers may need to sign in.
+
 ## Legal and production status
 
 Viewing links and publicly accessible screenshot references do not convey reuse rights. No show episodes, show screenshots, show music or fan art are included. The review cut uses original graphics, generated music/SFX and a separately documented synthetic voice; see its [audio and licensing plan](production/episode-001/audio/audio-plan.md). Before publication, verify the specific release and frame, obtain appropriate permission or a case-specific legal review, and use original graphics or omit the shot when clearance is unavailable. The [footage plan](production/episode-001/footage/footage-list.csv) records unresolved items. UK/US provider availability and episode numbering can differ; use the title and production code.

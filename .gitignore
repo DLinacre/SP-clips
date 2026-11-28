@@ -7,3 +7,4 @@ __pycache__/
 
 # Large review renders stay in the workspace, not ordinary Git history.
 production/episode-001/export/*.mp4
+/site-build/
