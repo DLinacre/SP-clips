@@ -1,0 +1,85 @@
+{
+  "id": "episode-001",
+  "title": "15 South Park Secrets You Probably Never Noticed",
+  "channel": "LIN4CRE",
+  "status": "review_cut_unpublished",
+  "published": false,
+  "youtube_url": null,
+  "runtime_seconds": 595.555,
+  "thumbnail_path": "production/episode-001/graphics/thumbnail.png",
+  "chapters": [
+    {
+      "start_seconds": 0.0,
+      "label": "Introduction"
+    },
+    {
+      "start_seconds": 17.38,
+      "label": "01 The alien in the test tube"
+    },
+    {
+      "start_seconds": 52.845,
+      "label": "02 A visitor behind the wheel"
+    },
+    {
+      "start_seconds": 88.785,
+      "label": "03 The alien-every-episode myth"
+    },
+    {
+      "start_seconds": 127.695,
+      "label": "04 The villain with a script-only name"
+    },
+    {
+      "start_seconds": 165.355,
+      "label": "05 The deliberately visible seam"
+    },
+    {
+      "start_seconds": 196.145,
+      "label": "06 The paper that never quite disappeared"
+    },
+    {
+      "start_seconds": 233.73,
+      "label": "07 A scene rescued from the pilot"
+    },
+    {
+      "start_seconds": 267.045,
+      "label": "08 Shelley's missing fire gag"
+    },
+    {
+      "start_seconds": 305.08,
+      "label": "09 Cartman's other pet"
+    },
+    {
+      "start_seconds": 340.515,
+      "label": "10 Craig's family tradition"
+    },
+    {
+      "start_seconds": 378.3,
+      "label": "11 From a fight to a relationship"
+    },
+    {
+      "start_seconds": 414.385,
+      "label": "12 The name the website changed"
+    },
+    {
+      "start_seconds": 452.195,
+      "label": "13 Kenny's life, death and memory problem"
+    },
+    {
+      "start_seconds": 492.105,
+      "label": "14 Cartman's worst family connection"
+    },
+    {
+      "start_seconds": 532.74,
+      "label": "15 The six-day schedule finally broke"
+    },
+    {
+      "start_seconds": 577.545,
+      "label": "Closing"
+    }
+  ],
+  "notes": [
+    "Original graphics only",
+    "No source-episode playback verified",
+    "Human editorial and rights review required"
+  ]
+}

@@ -1,0 +1,410 @@
+[
+  {
+    "section": "hook",
+    "card": 1,
+    "start_sample": 0,
+    "end_sample": 72480,
+    "image": "production/episode-001/graphics/cards/hook-1.png",
+    "headline": "THE BACKGROUND / THE HISTORY"
+  },
+  {
+    "section": "hook",
+    "card": 2,
+    "start_sample": 72480,
+    "end_sample": 153960,
+    "image": "production/episode-001/graphics/cards/hook-2.png",
+    "headline": "THE CLUES / YOU MISSED"
+  },
+  {
+    "section": "hook",
+    "card": 3,
+    "start_sample": 153960,
+    "end_sample": 417120,
+    "image": "production/episode-001/graphics/cards/hook-3.png",
+    "headline": "FIFTEEN / DOCUMENTED DETAILS"
+  },
+  {
+    "section": "01",
+    "card": 1,
+    "start_sample": 417120,
+    "end_sample": 686880,
+    "image": "production/episode-001/graphics/cards/01-1.png",
+    "headline": "BEHIND THE / COMMANDER"
+  },
+  {
+    "section": "01",
+    "card": 2,
+    "start_sample": 686880,
+    "end_sample": 878040,
+    "image": "production/episode-001/graphics/cards/01-2.png",
+    "headline": "A TEST-TUBE / TOWEL"
+  },
+  {
+    "section": "01",
+    "card": 3,
+    "start_sample": 878040,
+    "end_sample": 1268280,
+    "image": "production/episode-001/graphics/cards/01-3.png",
+    "headline": "GUIDE CHECKED / FRAME UNVERIFIED"
+  },
+  {
+    "section": "02",
+    "card": 1,
+    "start_sample": 1268280,
+    "end_sample": 1522440,
+    "image": "production/episode-001/graphics/cards/02-1.png",
+    "headline": "LOOK PAST / THE PASSENGERS"
+  },
+  {
+    "section": "02",
+    "card": 2,
+    "start_sample": 1522440,
+    "end_sample": 1785600,
+    "image": "production/episode-001/graphics/cards/02-2.png",
+    "headline": "THE LIMO / DRIVER"
+  },
+  {
+    "section": "02",
+    "card": 3,
+    "start_sample": 1785600,
+    "end_sample": 2130840,
+    "image": "production/episode-001/graphics/cards/02-3.png",
+    "headline": "STUDIO STILL / NOT A LICENSE"
+  },
+  {
+    "section": "03",
+    "card": 1,
+    "start_sample": 2130840,
+    "end_sample": 2424000,
+    "image": "production/episode-001/graphics/cards/03-1.png",
+    "headline": "2008: FIRST / SEVEN EPISODES"
+  },
+  {
+    "section": "03",
+    "card": 2,
+    "start_sample": 2424000,
+    "end_sample": 2785440,
+    "image": "production/episode-001/graphics/cards/03-2.png",
+    "headline": "2009 CONTEST / BROADCAST"
+  },
+  {
+    "section": "03",
+    "card": 3,
+    "start_sample": 2785440,
+    "end_sample": 3064680,
+    "image": "production/episode-001/graphics/cards/03-3.png",
+    "headline": "NOT EVERY / EPISODE"
+  },
+  {
+    "section": "04",
+    "card": 1,
+    "start_sample": 3064680,
+    "end_sample": 3296640,
+    "image": "production/episode-001/graphics/cards/04-1.png",
+    "headline": "A NAME OUTSIDE / THE EPISODE"
+  },
+  {
+    "section": "04",
+    "card": 2,
+    "start_sample": 3296640,
+    "end_sample": 3602280,
+    "image": "production/episode-001/graphics/cards/04-2.png",
+    "headline": "THE SCRIPT / SAYS GARY"
+  },
+  {
+    "section": "04",
+    "card": 3,
+    "start_sample": 3602280,
+    "end_sample": 3968520,
+    "image": "production/episode-001/graphics/cards/04-3.png",
+    "headline": "CREW NAME / NOT DIALOGUE"
+  },
+  {
+    "section": "05",
+    "card": 1,
+    "start_sample": 3968520,
+    "end_sample": 4224480,
+    "image": "production/episode-001/graphics/cards/05-1.png",
+    "headline": "TWO WORLDS / ONE SHOT"
+  },
+  {
+    "section": "05",
+    "card": 2,
+    "start_sample": 4224480,
+    "end_sample": 4415640,
+    "image": "production/episode-001/graphics/cards/05-2.png",
+    "headline": "THE SEAM / WAS DELIBERATE"
+  },
+  {
+    "section": "05",
+    "card": 3,
+    "start_sample": 4415640,
+    "end_sample": 4707480,
+    "image": "production/episode-001/graphics/cards/05-3.png",
+    "headline": "OLD FILM TRICK / NEW MEDIUM"
+  },
+  {
+    "section": "06",
+    "card": 1,
+    "start_sample": 4707480,
+    "end_sample": 4883040,
+    "image": "production/episode-001/graphics/cards/06-1.png",
+    "headline": "PAPER / PILOT"
+  },
+  {
+    "section": "06",
+    "card": 2,
+    "start_sample": 4883040,
+    "end_sample": 5258280,
+    "image": "production/episode-001/graphics/cards/06-2.png",
+    "headline": "SCANNED / TEXTURES"
+  },
+  {
+    "section": "06",
+    "card": 3,
+    "start_sample": 5258280,
+    "end_sample": 5609520,
+    "image": "production/episode-001/graphics/cards/06-3.png",
+    "headline": "DIGITALLY / RECONSTRUCTED"
+  },
+  {
+    "section": "07",
+    "card": 1,
+    "start_sample": 5609520,
+    "end_sample": 5872080,
+    "image": "production/episode-001/graphics/cards/07-1.png",
+    "headline": "MADE FOR / THE PILOT"
+  },
+  {
+    "section": "07",
+    "card": 2,
+    "start_sample": 5872080,
+    "end_sample": 6095640,
+    "image": "production/episode-001/graphics/cards/07-2.png",
+    "headline": "CUT FOR / TIME"
+  },
+  {
+    "section": "07",
+    "card": 3,
+    "start_sample": 6095640,
+    "end_sample": 6409080,
+    "image": "production/episode-001/graphics/cards/07-3.png",
+    "headline": "REUSED IN / EPISODE FIVE"
+  },
+  {
+    "section": "08",
+    "card": 1,
+    "start_sample": 6409080,
+    "end_sample": 6608040,
+    "image": "production/episode-001/graphics/cards/08-1.png",
+    "headline": "A SHELLEY / SCENE"
+  },
+  {
+    "section": "08",
+    "card": 2,
+    "start_sample": 6608040,
+    "end_sample": 6949680,
+    "image": "production/episode-001/graphics/cards/08-2.png",
+    "headline": "A FIRE GAG / REMOVED"
+  },
+  {
+    "section": "08",
+    "card": 3,
+    "start_sample": 6949680,
+    "end_sample": 7321920,
+    "image": "production/episode-001/graphics/cards/08-3.png",
+    "headline": "GUIDE ACCOUNT / NOT PLAYBACK"
+  },
+  {
+    "section": "09",
+    "card": 1,
+    "start_sample": 7321920,
+    "end_sample": 7513680,
+    "image": "production/episode-001/graphics/cards/09-1.png",
+    "headline": "CARTMAN'S / OTHER PET"
+  },
+  {
+    "section": "09",
+    "card": 2,
+    "start_sample": 7513680,
+    "end_sample": 7843920,
+    "image": "production/episode-001/graphics/cards/09-2.png",
+    "headline": "FLUFFY / THE PIG"
+  },
+  {
+    "section": "09",
+    "card": 3,
+    "start_sample": 7843920,
+    "end_sample": 8172360,
+    "image": "production/episode-001/graphics/cards/09-3.png",
+    "headline": "A LATER / GUIDE LISTING"
+  },
+  {
+    "section": "10",
+    "card": 1,
+    "start_sample": 8172360,
+    "end_sample": 8429520,
+    "image": "production/episode-001/graphics/cards/10-1.png",
+    "headline": "CRAIG'S / HABIT"
+  },
+  {
+    "section": "10",
+    "card": 2,
+    "start_sample": 8429520,
+    "end_sample": 8804760,
+    "image": "production/episode-001/graphics/cards/10-2.png",
+    "headline": "MEET THE / FAMILY"
+  },
+  {
+    "section": "10",
+    "card": 3,
+    "start_sample": 8804760,
+    "end_sample": 9079200,
+    "image": "production/episode-001/graphics/cards/10-3.png",
+    "headline": "A FAMILY / TRADITION"
+  },
+  {
+    "section": "11",
+    "card": 1,
+    "start_sample": 9079200,
+    "end_sample": 9350760,
+    "image": "production/episode-001/graphics/cards/11-1.png",
+    "headline": "1999: A / FIGHT"
+  },
+  {
+    "section": "11",
+    "card": 2,
+    "start_sample": 9350760,
+    "end_sample": 9650400,
+    "image": "production/episode-001/graphics/cards/11-2.png",
+    "headline": "2015: A / RUMOUR"
+  },
+  {
+    "section": "11",
+    "card": 3,
+    "start_sample": 9650400,
+    "end_sample": 9945240,
+    "image": "production/episode-001/graphics/cards/11-3.png",
+    "headline": "A VERY DIFFERENT / REUNION"
+  },
+  {
+    "section": "12",
+    "card": 1,
+    "start_sample": 9945240,
+    "end_sample": 10114800,
+    "image": "production/episode-001/graphics/cards/12-1.png",
+    "headline": "THE NAME / REVEAL"
+  },
+  {
+    "section": "12",
+    "card": 2,
+    "start_sample": 10114800,
+    "end_sample": 10497840,
+    "image": "production/episode-001/graphics/cards/12-2.png",
+    "headline": "TOKEN → / TOLKIEN"
+  },
+  {
+    "section": "12",
+    "card": 3,
+    "start_sample": 10497840,
+    "end_sample": 10852680,
+    "image": "production/episode-001/graphics/cards/12-3.png",
+    "headline": "A WIKI / PAPER TRAIL"
+  },
+  {
+    "section": "13",
+    "card": 1,
+    "start_sample": 10852680,
+    "end_sample": 11099040,
+    "image": "production/episode-001/graphics/cards/13-1.png",
+    "headline": "KENNY'S / RETURN"
+  },
+  {
+    "section": "13",
+    "card": 2,
+    "start_sample": 11099040,
+    "end_sample": 11443080,
+    "image": "production/episode-001/graphics/cards/13-2.png",
+    "headline": "MYSTERION / REMEMBERS"
+  },
+  {
+    "section": "13",
+    "card": 3,
+    "start_sample": 11443080,
+    "end_sample": 11810520,
+    "image": "production/episode-001/graphics/cards/13-3.png",
+    "headline": "ONE RULE / ONE EXCEPTION"
+  },
+  {
+    "section": "14",
+    "card": 1,
+    "start_sample": 11810520,
+    "end_sample": 12091080,
+    "image": "production/episode-001/graphics/cards/14-1.png",
+    "headline": "THE REVENGE / IN 2001"
+  },
+  {
+    "section": "14",
+    "card": 2,
+    "start_sample": 12091080,
+    "end_sample": 12476520,
+    "image": "production/episode-001/graphics/cards/14-2.png",
+    "headline": "THE FATHER / IN 2010"
+  },
+  {
+    "section": "14",
+    "card": 3,
+    "start_sample": 12476520,
+    "end_sample": 12785760,
+    "image": "production/episode-001/graphics/cards/14-3.png",
+    "headline": "SCOTT: / HALF-BROTHER"
+  },
+  {
+    "section": "15",
+    "card": 1,
+    "start_sample": 12785760,
+    "end_sample": 13147200,
+    "image": "production/episode-001/graphics/cards/15-1.png",
+    "headline": "SIX DAYS / TO AIR"
+  },
+  {
+    "section": "15",
+    "card": 2,
+    "start_sample": 13147200,
+    "end_sample": 13518240,
+    "image": "production/episode-001/graphics/cards/15-2.png",
+    "headline": "THE POWER / WENT OUT"
+  },
+  {
+    "section": "15",
+    "card": 3,
+    "start_sample": 13518240,
+    "end_sample": 13861080,
+    "image": "production/episode-001/graphics/cards/15-3.png",
+    "headline": "THE DEADLINE / WAS MISSED"
+  },
+  {
+    "section": "outro",
+    "card": 1,
+    "start_sample": 13861080,
+    "end_sample": 13964760,
+    "image": "production/episode-001/graphics/cards/outro-1.png",
+    "headline": "WHICH ONE / DID YOU KNOW?"
+  },
+  {
+    "section": "outro",
+    "card": 2,
+    "start_sample": 13964760,
+    "end_sample": 14024040,
+    "image": "production/episode-001/graphics/cards/outro-2.png",
+    "headline": "KEEP / LOOKING"
+  },
+  {
+    "section": "outro",
+    "card": 3,
+    "start_sample": 14024040,
+    "end_sample": 14293320,
+    "image": "production/episode-001/graphics/cards/outro-3.png",
+    "headline": "A GOOD SECRET / DESERVES A SOURCE"
+  }
+]
