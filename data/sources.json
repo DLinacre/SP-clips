@@ -1,0 +1,1085 @@
+{
+  "schema_version": "1.0",
+  "research_as_of": "2026-11-28",
+  "note": "Source and locator register. research_as_of is a cutoff, not a claim that every URL was fetched on that date. Individual retrieval dates were not logged; consult assessments and recheck. Published pages may be edited, restricted or unavailable; a link is not reuse permission.",
+  "sources": [
+    {
+      "id": "INDEX",
+      "title": "South Park Studios episode index",
+      "url": "https://southpark.cc.com/wiki/List_of_Episodes",
+      "source_type": "rights-holder wiki",
+      "assessment": "Useful title/production metadata; partly out of air order and some dates disagree with players."
+    },
+    {
+      "id": "TV",
+      "title": "South Park Studios: seasons catalog",
+      "url": "https://southpark.cc.com/seasons/south-park",
+      "source_type": "rights-holder catalog",
+      "assessment": "Legal viewing entry point; some episodes unavailable and region/paywall dependent; not a reuse licence."
+    },
+    {
+      "id": "P1",
+      "title": "Paramount+ season 1 catalog",
+      "url": "https://www.paramountplus.com/shows/south-park/episodes/1/",
+      "source_type": "licensed streaming catalog",
+      "assessment": "Volcano S1E2, Weight Gain 4000 S1E3; Damien S1E10; catalog and Comedy Central disagree."
+    },
+    {
+      "id": "P5",
+      "title": "Paramount+ Towelie / season 5 catalog",
+      "url": "https://www.paramountplus.com/shows/video/tsIIVtV2C1bqj_KjlkhJxXXQSmCT1D4m/",
+      "source_type": "licensed streaming catalog",
+      "assessment": "Lists Towelie S5E8 and Cartmanland S5E6; subscription/region dependent; not a licence."
+    },
+    {
+      "id": "PILOT",
+      "title": "Cartman Gets an Anal Probe guide",
+      "url": "https://southpark.cc.com/w/index.php/Cartman_Gets_an_Anal_Probe",
+      "source_type": "rights-holder wiki",
+      "assessment": "Episode and production background; editable guide, not a recording of independent playback."
+    },
+    {
+      "id": "ELEPHANT",
+      "title": "An Elephant Makes Love to a Pig, historic guide",
+      "url": "https://southpark.cc.com/w/index.php?title=An_Elephant_Makes_Love_to_a_Pig&oldid=9",
+      "source_type": "rights-holder wiki",
+      "assessment": "Old guide states the cafeteria scene was cut from pilot, later used here; Shelly and Fluffy identified."
+    },
+    {
+      "id": "FLUFFY",
+      "title": "Fluffy character guide",
+      "url": "https://southpark.cc.com/w/index.php/Fluffy",
+      "source_type": "rights-holder wiki",
+      "assessment": "Identifies Cartman’s female pot-bellied pig, with two episode appearances; wiki uses production numbering."
+    },
+    {
+      "id": "CHEROKEE",
+      "title": "Cherokee Hair Tampons",
+      "url": "https://southpark.cc.com/wiki/Cherokee_Hair_Tampons",
+      "source_type": "rights-holder wiki",
+      "assessment": "Guide explicitly notes the pig’s return; wiki E07 versus Comedy Central player E06."
+    },
+    {
+      "id": "CHEROKEESCRIPT",
+      "title": "Cherokee Hair Tampons script reference",
+      "url": "https://southpark.wiki.gg/images/407.pdf?ff4710=",
+      "source_type": "fan-hosted script copy",
+      "assessment": "The script copy places Stan and Butters in a hallway with Fluffy; its provenance and hosting authority are unverified. It is not proof of a final frame or rights to reproduce."
+    },
+    {
+      "id": "CHEROKEETRANS",
+      "title": "Cherokee Hair Tampons fan transcript",
+      "url": "https://www.planearium.de/downloads/scripts/scripts-407.htm",
+      "source_type": "fan transcript",
+      "assessment": "Names Stan and Butters in the hallway scene. Its provenance and independence from other accounts are unverified; it is a lead, not authenticated playback."
+    },
+    {
+      "id": "COW",
+      "title": "Cow Days guide",
+      "url": "https://southpark.cc.com/wiki/Cow_Days",
+      "source_type": "rights-holder wiki",
+      "assessment": "Names two Visitor locations, including the limo at the end."
+    },
+    {
+      "id": "COWFAQ",
+      "title": "Is there an alien in every episode?",
+      "url": "https://southpark.cc.com/news/x7pyvh/fan-question-is-it-true-there-s-an-alien-hidden-in-every-episode",
+      "source_type": "rights-holder editorial",
+      "assessment": "Studio says no; explicitly cites limo and pageant examples; its embedded limo still was visually inspected. Page is not permission to reproduce it."
+    },
+    {
+      "id": "COWSTILL",
+      "title": "Cow Days limo fan screenshot",
+      "url": "https://www.reddit.com/r/southpark/comments/bi0zk9/s02e13_cow_days_spotted_an_alien_driving_a_limo/",
+      "source_type": "third-party screenshot",
+      "assessment": "Screenshot inspected: Visitor visible in limo window. Upstream version, authenticity and image permissions not established."
+    },
+    {
+      "id": "FILM",
+      "title": "Bigger, Longer & Uncut guide",
+      "url": "https://southpark.cc.com/w/index.php/South_Park:_Bigger,_Longer_%26_Uncut",
+      "source_type": "rights-holder wiki",
+      "assessment": "Film facts and three Visitor leads. A film, not S2E2 despite misleading wiki fields."
+    },
+    {
+      "id": "FILMIMAGE",
+      "title": "Bigger, Longer & Uncut bill still",
+      "url": "https://www.cbr.com/south-park-movie-trivia/",
+      "source_type": "third-party screenshot",
+      "assessment": "Inspected published still shows a Visitor-like face on Sheila’s bill; access/reuse rights unknown."
+    },
+    {
+      "id": "FILMIMAGE2",
+      "title": "Bigger, Longer & Uncut bill annotated still",
+      "url": "https://alien-ufo-research.com/researchdiscussion/south-park-aliens/",
+      "source_type": "third-party screenshot",
+      "assessment": "Independent host, potentially same underlying frame; cannot independently authenticate film version."
+    },
+    {
+      "id": "FILMUK",
+      "title": "UK film viewing availability",
+      "url": "https://www.justwatch.com/uk/movie/south-park-bigger-longer-and-uncut",
+      "source_type": "availability directory",
+      "assessment": "Legal provider links; availability, subscriptions and prices change. No reuse permission."
+    },
+    {
+      "id": "FILMAPPLE",
+      "title": "Film on Apple TV UK",
+      "url": "https://tv.apple.com/gb/movie/south-park-bigger-longer/umc.cmc.62s4owcdtuu1k4lh6r5cn11qe",
+      "source_type": "licensed streaming catalog",
+      "assessment": "UK viewing listing linked by JustWatch; rent/buy and regional terms apply."
+    },
+    {
+      "id": "CONTEST08",
+      "title": "Find the Aliens in Season 12",
+      "url": "https://southpark.cc.com/news/a9aaly/find-the-aliens-in-season-12",
+      "source_type": "rights-holder editorial",
+      "assessment": "Contemporaneous 2008 promotion says one Visitor in each of the first seven S12 episodes; not all episodes ever."
+    },
+    {
+      "id": "CONTEST09",
+      "title": "Become a South Park Citizen",
+      "url": "https://southpark.cc.com/news/tk5sk7/become-a-south-park-citizen",
+      "source_type": "rights-holder editorial",
+      "assessment": "During contest entry, added alien was in Wednesday Comedy Central broadcast, not site stream; later editions unknown."
+    },
+    {
+      "id": "CONTEST09B",
+      "title": "Find the Alien Contest reminder",
+      "url": "https://southpark.cc.com/news/hthwen/find-the-alien-contest-reminder-two-more-chances",
+      "source_type": "rights-holder editorial",
+      "assessment": "Confirms second half of season 13, weekly entry and contemporaneous site exclusion."
+    },
+    {
+      "id": "WINNER",
+      "title": "Season Premiere Tonight: Matthew Klinner",
+      "url": "https://southpark.cc.com/news/yhlhov/season-premiere-tonight",
+      "source_type": "rights-holder editorial",
+      "assessment": "Names the contest winner and prospectively says his likeness will appear at the end of the S14 premiere opening; the frame was not inspected."
+    },
+    {
+      "id": "CONTESTSTILLS",
+      "title": "Contemporary contest images",
+      "url": "https://www.cliqueclack.com/tv/2009/10/14/south-park-what-an-obscure-place-for-an-alien/",
+      "source_type": "contemporary third-party screenshots",
+      "assessment": "Both published images inspected; links do not establish licence or original broadcast source independently."
+    },
+    {
+      "id": "EEK",
+      "title": "Eek, A Penis! guide",
+      "url": "https://southpark.cc.com/wiki/Eek,_A_Penis!",
+      "source_type": "rights-holder wiki",
+      "assessment": "Says a Visitor is in trees behind Cartman and Kenny."
+    },
+    {
+      "id": "EEKSTILL",
+      "title": "Eek tree, fan screenshot",
+      "url": "https://alien-ufo-research.com/images/forum-images/eek-1.png",
+      "source_type": "third-party screenshot",
+      "assessment": "Inspected annotated low-resolution frame; shape is subtle, version and hosting rights uncertain."
+    },
+    {
+      "id": "TOWELIE",
+      "title": "Towelie guide and production art",
+      "url": "https://southpark.cc.com/wiki/Towelie_(episode)",
+      "source_type": "rights-holder wiki / production art",
+      "assessment": "Specifies test-tube Visitor, script-only Gary name, four-animator shot and merchandise joke."
+    },
+    {
+      "id": "TOWELIEIMG",
+      "title": "Towelie official Visitor image",
+      "url": "https://images.paramount.tech/path/mgid:file:gsp:entertainment-assets:/sps/shared/blog/art/0508_BTS_05_Visitor.jpg",
+      "source_type": "rights-holder image reference",
+      "assessment": "Embedded by official guide; raw image fetch returned error; availability and reproduction rights not guaranteed."
+    },
+    {
+      "id": "TOWELIEFAN1",
+      "title": "Towelie still, fan post 1",
+      "url": "https://www.reddit.com/r/southpark/comments/cjysop/found_an_alien_on_one_of_the_mutant_towels_at_the/",
+      "source_type": "third-party screenshot",
+      "assessment": "Inspected; shows the mark. No proof of exact stream version or permission."
+    },
+    {
+      "id": "TOWELIEFAN2",
+      "title": "Towelie still, fan post 2",
+      "url": "https://www.reddit.com/r/southpark/comments/8hzk8t/found_a_well_hidden_visitor_in_towelie/",
+      "source_type": "third-party screenshot",
+      "assessment": "Independently posted capture inspected; same scene; rights not established."
+    },
+    {
+      "id": "VISITORS",
+      "title": "Visitors character guide",
+      "url": "https://southpark.cc.com/wiki/Visitors",
+      "source_type": "rights-holder wiki",
+      "assessment": "Useful lead list; stale last-appearance metadata and no evidence of a Visitor in every episode."
+    },
+    {
+      "id": "FANGUIDE",
+      "title": "Fan-created South Park Visitor gallery",
+      "url": "https://alien-ufo-research.com/researchdiscussion/south-park-aliens/",
+      "source_type": "fan archive",
+      "assessment": "Fan screenshot lead; some episode numbers and captions are wrong. Images public but permissions and source versions unverified."
+    },
+    {
+      "id": "GALLERY",
+      "title": "South Park Archives Visitor image gallery",
+      "url": "https://southpark.wiki.gg/wiki/Visitors/Gallery",
+      "source_type": "fan archive",
+      "assessment": "Specific image captions and links are leads, not independent playback or reuse permission. One Super Fun Time image explicitly does not show claimed figure."
+    },
+    {
+      "id": "VISITORFAN",
+      "title": "South Park Archives Visitors article",
+      "url": "https://southpark.wiki.gg/wiki/Visitors",
+      "source_type": "fan archive",
+      "assessment": "Fan list supplies scene descriptions; repeated claims may share sources."
+    },
+    {
+      "id": "STOUGH",
+      "title": "Eric Stough, Visitor FAQ, July 2001",
+      "url": "https://southpark.cc.com/news/6vyha2/354-breayle-july-30-2001",
+      "source_type": "rights-holder editorial",
+      "assessment": "Animation director confirms one in Merlin’s lair and two in Super Best Friends; latter locations redacted."
+    },
+    {
+      "id": "PINK",
+      "title": "Pinkeye guide",
+      "url": "https://southpark.cc.com/wiki/Pinkeye",
+      "source_type": "rights-holder wiki",
+      "assessment": "Lists morgue-jar and calendar leads; not independently observed in the episode."
+    },
+    {
+      "id": "ROGER",
+      "title": "Roger Ebert Should Lay Off the Fatty Foods",
+      "url": "https://southpark.cc.com/wiki/Roger_Ebert_Should_Lay_Off_the_Fatty_Foods",
+      "source_type": "rights-holder wiki",
+      "assessment": "Guide reports Visitor control-panel outline; exact frame unverified."
+    },
+    {
+      "id": "SPOOKY",
+      "title": "Spookyfish guide",
+      "url": "https://southpark.cc.com/wiki/Spookyfish",
+      "source_type": "rights-holder wiki",
+      "assessment": "Describes fake split-screen seam and reports separate sign/tree Visitor leads."
+    },
+    {
+      "id": "SPOOKYSTILL",
+      "title": "Spookyfish seam screenshot",
+      "url": "https://www.reddit.com/r/TVDetails/comments/6rcqrn/in_the_south_park_episode_spookyfish_whenever/",
+      "source_type": "third-party screenshot",
+      "assessment": "Still visually inspected; seam visible. Rights/version not established."
+    },
+    {
+      "id": "SPONT",
+      "title": "Spontaneous Combustion guide",
+      "url": "https://southpark.cc.com/wiki/Spontaneous_Combustion",
+      "source_type": "rights-holder wiki",
+      "assessment": "Moon Visitor lead; exact appearance and version require playback."
+    },
+    {
+      "id": "NANNERS",
+      "title": "Chef Goes Nanners guide",
+      "url": "https://southpark.cc.com/wiki/Chef_Goes_Nanners",
+      "source_type": "rights-holder wiki",
+      "assessment": "Visitor behind tree at Klan rally; Fluffy/Sparky drawings; warns source numbers in production order."
+    },
+    {
+      "id": "CONDOM",
+      "title": "Proper Condom Use guide",
+      "url": "https://southpark.cc.com/wiki/Proper_Condom_Use",
+      "source_type": "rights-holder wiki",
+      "assessment": "One tree Visitor described; a different wiki.gg scene is not corroboration. Do not assert an episode-wide count."
+    },
+    {
+      "id": "JARED",
+      "title": "Jared Has Aides guide",
+      "url": "https://southpark.cc.com/wiki/Jared_Has_Aides",
+      "source_type": "rights-holder wiki",
+      "assessment": "Restaurant, spoon and mayor Visitor leads; wiki E02 vs air-order E01."
+    },
+    {
+      "id": "MARG",
+      "title": "Margaritaville guide",
+      "url": "https://southpark.cc.com/wiki/Margaritaville",
+      "source_type": "rights-holder wiki",
+      "assessment": "Reports Visitor above Channel 9 logo on news."
+    },
+    {
+      "id": "CARTMOM1",
+      "title": "Cartman’s Mom Is a Dirty Slut",
+      "url": "https://southpark.cc.com/w/index.php?title=Cartman%27s_Mom_Is_a_Dirty_Slut&oldid=14542",
+      "source_type": "rights-holder wiki",
+      "assessment": "Guide reports Visitor behind Chief Running Water during lab finale."
+    },
+    {
+      "id": "CARTMOM2",
+      "title": "Cartman’s Mom Is Still a Dirty Slut",
+      "url": "https://southpark.cc.com/wiki/Cartman%27s_Mom_Is_Still_a_Dirty_Slut",
+      "source_type": "rights-holder wiki",
+      "assessment": "Reports Visitor among potential fathers and the dated original paternity reveal."
+    },
+    {
+      "id": "CHICKEN",
+      "title": "Chickenlover guide",
+      "url": "https://southpark.cc.com/wiki/Chickenlover",
+      "source_type": "rights-holder wiki",
+      "assessment": "Reports petting-zoo Visitor and classroom background Easter eggs."
+    },
+    {
+      "id": "TENNIS",
+      "title": "Conjoined Fetus Lady guide",
+      "url": "https://southpark.cc.com/wiki/Conjoined_Fetus_Lady",
+      "source_type": "rights-holder wiki",
+      "assessment": "Reports Visitor playing tennis on poster during dodgeball talk."
+    },
+    {
+      "id": "SUMMER",
+      "title": "Summer Sucks guide",
+      "url": "https://southpark.cc.com/wiki/Summer_Sucks",
+      "source_type": "rights-holder wiki",
+      "assessment": "Reports swimming-pool Visitor."
+    },
+    {
+      "id": "SALTY",
+      "title": "Chef’s Chocolate Salty Balls guide",
+      "url": "https://southpark.cc.com/wiki/Chef%27s_Chocolate_Salty_Balls",
+      "source_type": "rights-holder wiki",
+      "assessment": "Reports theater and crowd Visitors; captions require frame review."
+    },
+    {
+      "id": "BUTTERS09",
+      "title": "Butters’ Bottom Bitch guide",
+      "url": "https://southpark.cc.com/w/index.php?title=Butters%27_Bottom_Bitch",
+      "source_type": "rights-holder wiki / production art",
+      "assessment": "Notes schedule Visitor and acknowledges Rebecca previously kissed Butters; contains specific production art."
+    },
+    {
+      "id": "HOOKED",
+      "title": "Hooked on Monkey Fonics guide",
+      "url": "https://southpark.cc.com/wiki/Hooked_on_Monkey_Fonics",
+      "source_type": "rights-holder wiki",
+      "assessment": "Rebecca kisses Butters; wiki labels production 0313 as E13, official player E12."
+    },
+    {
+      "id": "TWEEK",
+      "title": "Tweek Vs. Craig guide",
+      "url": "https://southpark.cc.com/w/index.php/Tweek_Vs._Craig",
+      "source_type": "rights-holder wiki",
+      "assessment": "Identifies family gesture, Stripe, live-action Pam Brady flashbacks; wiki E04 vs player E05."
+    },
+    {
+      "id": "CRAIG",
+      "title": "Craig Tucker character guide",
+      "url": "https://southpark.cc.com/w/index.php/Craig_Tucker",
+      "source_type": "rights-holder wiki",
+      "assessment": "Craig/Tweek have a history before their later relationship."
+    },
+    {
+      "id": "CREEK",
+      "title": "Tweek x Craig guide",
+      "url": "https://southpark.cc.com/wiki/Tweek_x_Craig",
+      "source_type": "rights-holder wiki",
+      "assessment": "2015 plot, submitted fan art, source of the pair’s later relationship; fan art rights are separate."
+    },
+    {
+      "id": "CREEKPRESS",
+      "title": "Tweek x Craig production press release",
+      "url": "https://southpark.cc.com/news/pbttyf/episode-1906-tweek-x-craig-press-release",
+      "source_type": "rights-holder editorial",
+      "assessment": "Studio explicitly solicited fan art before airing."
+    },
+    {
+      "id": "PARENTS",
+      "title": "What are the boys’ dads’ names?",
+      "url": "https://southpark.cc.com/news/qcfr0m/fan-question-what-are-the-names-of-all-the-boys-dads",
+      "source_type": "rights-holder editorial",
+      "assessment": "Names fathers and Chris/Stephen and Swanson/Valmer changes; incorrectly calls Tweek vs Craig season 4."
+    },
+    {
+      "id": "DAD",
+      "title": "Who is Cartman’s father?",
+      "url": "https://southpark.cc.com/news/or8g7w/fan-question-who-is-cartman-s-father",
+      "source_type": "rights-holder editorial",
+      "assessment": "Confirms Jack Tenorman and Scott half-brother; 201 retcon, not current paternity ambiguity."
+    },
+    {
+      "id": "SCOTT",
+      "title": "Scott Tenorman Must Die guide",
+      "url": "https://southpark.cc.com/wiki/Scott_Tenorman_Must_Die",
+      "source_type": "rights-holder wiki",
+      "assessment": "Story of arranged shooting and chili; broadcast vs production ordering differs."
+    },
+    {
+      "id": "KENNYBABY",
+      "title": "What was that episode with baby Kenny?",
+      "url": "https://southpark.cc.com/news/cflsfq/fan-question-what-was-that-episode-with-baby-kenny",
+      "source_type": "rights-holder editorial",
+      "assessment": "Lists 2000/2010 rebirths, dialogue says 52nd; not a present-day death total."
+    },
+    {
+      "id": "KENNYCOUNT",
+      "title": "Official Kenny death count (2014 snapshot)",
+      "url": "https://southpark.cc.com/news/9etmll/fan-question-is-there-an-official-death-count-for-kenny",
+      "source_type": "rights-holder editorial",
+      "assessment": "97 was a 2014 tally under stated inclusion rules, not a current universal number."
+    },
+    {
+      "id": "MYSTERION",
+      "title": "Mysterion Rises guide",
+      "url": "https://southpark.cc.com/wiki/Mysterion_Rises",
+      "source_type": "rights-holder wiki",
+      "assessment": "His memory and cult origin in this arc; other episodes may contradict generalizations."
+    },
+    {
+      "id": "CARTMANLAND",
+      "title": "Cartmanland guide",
+      "url": "https://southpark.cc.com/wiki/Cartmanland",
+      "source_type": "rights-holder wiki",
+      "assessment": "Earlier line recognizes frequent Kenny deaths; not all characters always forget."
+    },
+    {
+      "id": "KITTY",
+      "title": "Did Cartman’s cat change sex?",
+      "url": "https://southpark.cc.com/news/7ej88a/fan-question-did-cartman-s-cat-change-sex",
+      "source_type": "rights-holder editorial",
+      "assessment": "Compares Cat Orgy / Major Boobage; speculative explanation is explicitly a guess."
+    },
+    {
+      "id": "Randy",
+      "title": "Randy Marsh guide",
+      "url": "https://southpark.cc.com/w/index.php/Randy_Marsh",
+      "source_type": "rights-holder wiki",
+      "assessment": "Randy debuted as geologist in Volcano before his father relationship was established."
+    },
+    {
+      "id": "VOLCANO",
+      "title": "Volcano historic guide",
+      "url": "https://southpark.cc.com/w/index.php?title=Volcano&oldid=3779",
+      "source_type": "rights-holder wiki",
+      "assessment": "Identifies Randy and later family reveal; episode number/date conflict with Paramount and copyright record."
+    },
+    {
+      "id": "COPYRIGHT",
+      "title": "US Copyright Office Volcano record",
+      "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11674664",
+      "source_type": "official public record",
+      "assessment": "Supports Aug 20 date, but conflict with Comedy Central listing remains; do not silently select chronology."
+    },
+    {
+      "id": "TOKIENOLD",
+      "title": "Tolkien Black wiki history",
+      "url": "https://southpark.cc.com/w/index.php?title=Tolkien_Black&diff=22386&oldid=20288",
+      "source_type": "rights-holder wiki revision",
+      "assessment": "Historical naming evidence; not a claim that every historical copy was changed."
+    },
+    {
+      "id": "TOKIENLOG",
+      "title": "Wiki move log Feb 2022",
+      "url": "https://southpark.cc.com/w/index.php?title=Special:Log/&offset=20220220160602%7C6661&limit=500",
+      "source_type": "rights-holder wiki log",
+      "assessment": "Text replacement and page move from Token to Tolkien recorded Feb 10, 2022."
+    },
+    {
+      "id": "BIGFIX",
+      "title": "The Big Fix guide",
+      "url": "https://southpark.cc.com/w/index.php?title=The_Big_Fix",
+      "source_type": "rights-holder wiki",
+      "assessment": "S25E02 retcons his name and the characters’ supposed knowledge."
+    },
+    {
+      "id": "DADSNAME",
+      "title": "Krazy Kripples guide",
+      "url": "https://southpark.cc.com/wiki/Krazy_Kripples",
+      "source_type": "rights-holder wiki",
+      "assessment": "Names Jimmy’s earlier surname Swanson; subsequent Valmer supported by studio FAQ."
+    },
+    {
+      "id": "MOMSNAME",
+      "title": "Starvin’ Marvin guide",
+      "url": "https://southpark.cc.com/w/index.php?title=Starvin%27_Marvin_%28episode%29",
+      "source_type": "rights-holder wiki",
+      "assessment": "Notes Kyle’s mother called Carol, then Sheila; not proof all mothers are the same person."
+    },
+    {
+      "id": "DEEP",
+      "title": "Deep Learning guide",
+      "url": "https://southpark.cc.com/wiki/Deep_Learning",
+      "source_type": "rights-holder wiki",
+      "assessment": "Credits Trey Parker & ChatGPT and describes the plot. Exact creative contribution not independently audited."
+    },
+    {
+      "id": "GOTH",
+      "title": "Goth Kids 3 production guide",
+      "url": "https://southpark.cc.com/w/index.php?title=Goth_Kids_3%3A_Dawn_of_the_Posers",
+      "source_type": "rights-holder wiki / production art",
+      "assessment": "Documents 2013 outage, delay, unused title and names; art is copyrighted."
+    },
+    {
+      "id": "VARIETY",
+      "title": "2013 missed deadline report",
+      "url": "https://variety.com/2013/tv/news/south-park-misses-episode-deadline-due-to-power-outage-1200732465/",
+      "source_type": "independent reporting",
+      "assessment": "Contemporary report quotes Comedy Central on outage and one-week delay."
+    },
+    {
+      "id": "SIXDAYS",
+      "title": "Six Days to South Park",
+      "url": "https://southpark.cc.com/news/k8423e/six-days-to-south-park-behind-the-scenes",
+      "source_type": "rights-holder editorial",
+      "assessment": "Super Fun Time specific production ran Thu Apr 17 to Wed Apr 23 2008; not every episode guarantee."
+    },
+    {
+      "id": "PAPER",
+      "title": "Construction-paper FAQ",
+      "url": "https://southpark.cc.com/news/712d55/faq-do-you-still-use-construction-paper-to-animate-the-show",
+      "source_type": "rights-holder editorial",
+      "assessment": "Pilot textures scanned for computer animation; no claim every frame of pilot was paper."
+    },
+    {
+      "id": "PAPER2",
+      "title": "Do you hand draw every scene?",
+      "url": "https://southpark.cc.com/news/78zs1w/fan-question-do-you-hand-draw-every-scene",
+      "source_type": "rights-holder editorial",
+      "assessment": "Maya and scanned pilot paper textures described as of 2016; production workflow can change."
+    },
+    {
+      "id": "TITLES",
+      "title": "When are episode names chosen?",
+      "url": "https://southpark.cc.com/news/elsvn9/fan-questions-do-you-pick-episode-names-before-production-or-during-it",
+      "source_type": "rights-holder editorial",
+      "assessment": "Contemporaneous production examples: The Cissy and It’s a Jersey Thing draft title changes."
+    },
+    {
+      "id": "AWESOM",
+      "title": "Behind the scenes of AWESOM-O",
+      "url": "https://southpark.cc.com/news/un2onf/behind-the-scenes-of-awesom-o",
+      "source_type": "rights-holder editorial",
+      "assessment": "Studio describes Honda ASIMO name and Ghost in the Shell scene homage."
+    },
+    {
+      "id": "BLACKFRIDAY",
+      "title": "Behind the scenes of Black Friday",
+      "url": "https://southpark.cc.com/news/uzfz90/behind-the-scenes-of-black-friday",
+      "source_type": "rights-holder editorial",
+      "assessment": "Details 2013 3D intro work and design, plus rejected four-part idea."
+    },
+    {
+      "id": "PAND2",
+      "title": "Pandemic 2: The Startling guide",
+      "url": "https://southpark.cc.com/wiki/Pandemic_2:_The_Startling",
+      "source_type": "rights-holder wiki",
+      "assessment": "Real live-action guinea pigs in costume as giant creatures."
+    },
+    {
+      "id": "POST",
+      "title": "SOUTH PARK: POST COVID guide",
+      "url": "https://southpark.cc.com/w/index.php?title=SOUTH_PARK%3A_POST_COVID",
+      "source_type": "rights-holder wiki",
+      "assessment": "Details the original future: Shelley and Sharon die; not a permanent present-day death."
+    },
+    {
+      "id": "RETURN",
+      "title": "SOUTH PARK: POST COVID: THE RETURN OF COVID guide",
+      "url": "https://southpark.cc.com/wiki/SOUTH_PARK:_POST_COVID:_THE_RETURN_OF_COVID",
+      "source_type": "rights-holder wiki",
+      "assessment": "In revised future Sharon, Shelley and Kenny are alive; event, not ordinary season episode."
+    },
+    {
+      "id": "GAMES1",
+      "title": "The Stick of Truth guide",
+      "url": "https://southpark.cc.com/wiki/South_Park:_The_Stick_of_Truth",
+      "source_type": "rights-holder wiki",
+      "assessment": "Game-only story, Visitors, Kenny’s game mechanic and load-screen cameos."
+    },
+    {
+      "id": "GAMES2",
+      "title": "The Fractured but Whole guide",
+      "url": "https://southpark.cc.com/w/index.php/South_Park:_The_Fractured_but_Whole",
+      "source_type": "rights-holder wiki",
+      "assessment": "Game-only references, reconstructed mall and disputed Terrance continuity."
+    },
+    {
+      "id": "TERRANCEFAN",
+      "title": "Terrance Mephesto character archive",
+      "url": "https://southpark.wiki.gg/wiki/Terrance_Mephesto",
+      "source_type": "fan archive",
+      "assessment": "Reports a game dialogue claim about Terrance and lists possible later TV appearances, including Scott Tenorman Must Die; none independently played or authenticated."
+    },
+    {
+      "id": "UBI",
+      "title": "Ubisoft Fractured but Whole launch",
+      "url": "https://news.ubisoft.com/en-us/article/7AYgu7uLPc0fAJV1XlFXE6/south-park-the-fractured-but-whole-october-17-release-date-announced",
+      "source_type": "game publisher",
+      "assessment": "Official 2017 sequel and New Kid role; copyright/streaming permission remains separate."
+    },
+    {
+      "id": "SNOW",
+      "title": "South Park Snow Day launch",
+      "url": "https://southpark.cc.com/news/odj620/south-park-snow-day-launch-today",
+      "source_type": "rights-holder editorial / publisher",
+      "assessment": "2024 game is 3D cooperative; marketing claim of series first not independently verified."
+    },
+    {
+      "id": "LOVER",
+      "title": "Cartman Finds Love guide",
+      "url": "https://southpark.cc.com/w/index.php?title=Cartman_Finds_Love",
+      "source_type": "rights-holder wiki",
+      "assessment": "Nichole and Cupid Me debut, Tolkien matchmaker story."
+    },
+    {
+      "id": "CISSY",
+      "title": "The Cissy guide",
+      "url": "https://southpark.cc.com/w/index.php/The_Cissy",
+      "source_type": "rights-holder wiki",
+      "assessment": "Randy’s Lorde identity follows previous episode, with story and art notes."
+    },
+    {
+      "id": "BERRIES",
+      "title": "Member Berries guide",
+      "url": "https://southpark.cc.com/wiki/Member_Berries",
+      "source_type": "rights-holder wiki",
+      "assessment": "Election mascot phrase returns 12 years later; distinguishes promotional video from final episode."
+    },
+    {
+      "id": "FRANCHISE",
+      "title": "Franchise Prequel guide",
+      "url": "https://southpark.cc.com/wiki/Franchise_Prequel",
+      "source_type": "rights-holder wiki",
+      "assessment": "S21E4 story and game tie-in; verify clips directly before edit."
+    },
+    {
+      "id": "SATAN18",
+      "title": "Nobody Got Cereal guide",
+      "url": "https://southpark.cc.com/w/index.php?title=Nobody_Got_Cereal",
+      "source_type": "rights-holder wiki",
+      "assessment": "Satan dies in ManBearPig fight; old wiki speculation of permanence is outdated."
+    },
+    {
+      "id": "SATAN25",
+      "title": "Sermon on the Mount guide",
+      "url": "https://southpark.cc.com/w/index.php?title=Sermon_on_the_%27Mount",
+      "source_type": "rights-holder wiki",
+      "assessment": "Satan appears in S27 premiere in 2025, contradicting old permanent-death claims."
+    },
+    {
+      "id": "SATAN28",
+      "title": "The Crap Out official announcement",
+      "url": "https://southpark.cc.com/news/zj0nfp/the-crap-out",
+      "source_type": "rights-holder editorial",
+      "assessment": "Later 2025 event explicitly includes Satan; confirms continued later appearances."
+    },
+    {
+      "id": "SHOTS",
+      "title": "Shots!!! guide",
+      "url": "https://southpark.cc.com/w/index.php?title=Shots%21%21%21",
+      "source_type": "rights-holder wiki",
+      "assessment": "300th episode and in-story 300,000 dollar milestone."
+    },
+    {
+      "id": "S29",
+      "title": "Season 29 official catalog",
+      "url": "https://southpark.cc.com/seasons/south-park/u4jry6/season-29",
+      "source_type": "rights-holder catalog",
+      "assessment": "Lists City Endings and official clips. Metadata reviewed; not a full season viewing."
+    },
+    {
+      "id": "WIKIUK",
+      "title": "S29 official Kenny ghost clip page",
+      "url": "https://southpark.cc.com/video-clips/4dqqjk/south-america-we-forgot-about-kenny",
+      "source_type": "rights-holder clip page",
+      "assessment": "Page describes Kenny’s spirit appearing, but reported the video unavailable when fetched; playback not inspected."
+    },
+    {
+      "id": "OFFICIALCLIPS",
+      "title": "Official South Park clips catalog",
+      "url": "https://southpark.cc.com/video-clips/gh0tg7/south-park-goth-kids-intro",
+      "source_type": "rights-holder clip page",
+      "assessment": "Named Goth intro clip; page may report unavailable depending on region."
+    },
+    {
+      "id": "MYTHS",
+      "title": "UK government copyright exceptions",
+      "url": "https://www.gov.uk/guidance/exceptions-to-copyright",
+      "source_type": "government guidance",
+      "assessment": "UK quotation/criticism exceptions are contextual, not blanket rights or legal advice."
+    },
+    {
+      "id": "YOUTUBE",
+      "title": "YouTube copyright and fair use",
+      "url": "https://support.google.com/youtube/answer/9783148",
+      "source_type": "platform guidance",
+      "assessment": "Short clips can still be claimed/blocked; platform systems are distinct from legal exceptions."
+    },
+    {
+      "id": "CLIPTOW",
+      "title": "Towelie: Tynacorp clip",
+      "url": "https://southpark.cc.com/video-clips/7o0xdz/south-america-tynacorp",
+      "source_type": "rights-holder clip page",
+      "assessment": "Tynacorp history; may be related rather than exact Visitor shot. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPSPK",
+      "title": "Spookyfish: Cartman vs Cartman",
+      "url": "https://southpark.cc.com/video-clips/otrffb/south-america-cartman-vs-cartman",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official description says the two Cartmans meet; exact seam requires playback. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPCRAIG",
+      "title": "Tweek vs Craig: Parents Are No Help",
+      "url": "https://southpark.cc.com/video-clips/03jatr/south-park-parents-are-no-help",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official clip page describes both families; exact gesture needs playback. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPPIG",
+      "title": "Love Gravy clip",
+      "url": "https://southpark.cc.com/video-clips/knk2iz/south-america-love-gravy",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official S1E5 Fluffy and elephant scene, not later return. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPBUT",
+      "title": "Butters: Go Get Some",
+      "url": "https://southpark.cc.com/video-clips/cb084e/south-america-go-get-some",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official S13E9 kissing scene; availability may vary. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPKYLE",
+      "title": "Hooked on Monkey Fonics: Pandora’s Box",
+      "url": "https://southpark.cc.com/video-clips/7jw9rz/south-america-pandora-s-box",
+      "source_type": "rights-holder clip page",
+      "assessment": "Related 1999 episode clip; does not assert it contains Butters’s kiss. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPTOKEN",
+      "title": "The Big Fix: I Suck",
+      "url": "https://southpark.cc.com/video-clips/6vymr6/south-america-i-suck",
+      "source_type": "rights-holder clip page",
+      "assessment": "Page describes name revelation and reported unavailable when fetched; not guaranteed playable. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPAI",
+      "title": "Deep Learning: ChatGPT Dude",
+      "url": "https://southpark.cc.com/video-clips/lq511h/south-america-chatgpt-dude",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official teaser; does not independently verify writing credits. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPSATAN18",
+      "title": "ManBearPig vs Satan",
+      "url": "https://southpark.cc.com/video-clips/m3pvve/south-america-manbearpig-vs-satan",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official scene page; target fight, playback untested. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPSATAN25",
+      "title": "Satan Knows Everything",
+      "url": "https://southpark.cc.com/video-clips/zqdbqx/south-america-satan-knows-everything",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official later clip page, S28E5; not first S27 return. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPCANCEL",
+      "title": "Cancelled: We’re All Famous",
+      "url": "https://southpark.cc.com/video-clips/24cadc/south-america-we-re-all-famous",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official scene page describes the Earth reality show. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPLO",
+      "title": "The Cissy: I AM Lorde",
+      "url": "https://southpark.cc.com/clips/zbxf06/i-am-lorde",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official scene page reveals Randy’s identity; playback untested. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPSHOW",
+      "title": "Goth Kids Intro",
+      "url": "https://southpark.cc.com/video-clips/gh0tg7/south-park-goth-kids-intro",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official intro clip page; musical rights are separate. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPGHOST",
+      "title": "We Forgot About Kenny",
+      "url": "https://southpark.cc.com/video-clips/4dqqjk/south-america-we-forgot-about-kenny",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official S29 clip page describes Kenny’s spirit; playback untested. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPCAT",
+      "title": "Richard the Turd",
+      "url": "https://southpark.cc.com/video-clips/s0vlqy/south-park-richard-the-turd",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official Cat Orgy clip describes Kitty in heat. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "CLIPS13",
+      "title": "Butters: You Gotta Take Your Medicine",
+      "url": "https://southpark.cc.com/video-clips/zhp6az/south-america-you-gotta-take-your-medicine",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official S13E9 boys tease Butters about kissing. Region/availability not verified; no reuse licence."
+    },
+    {
+      "id": "E201",
+      "title": "201 episode guide",
+      "url": "https://southpark.cc.com/wiki/201",
+      "source_type": "rights-holder wiki",
+      "assessment": "Plot and production/censorship context; episode is restricted on the fetched official player."
+    },
+    {
+      "id": "SHELLEY",
+      "title": "Shelley Marsh character guide",
+      "url": "https://southpark.cc.com/w/index.php/Shelley_Marsh",
+      "source_type": "rights-holder wiki",
+      "assessment": "Identifies Shelley as Stan’s older sister. Spelling varies across publications."
+    },
+    {
+      "id": "KENNYPROFILE",
+      "title": "Kenny McCormick character guide",
+      "url": "https://southpark.cc.com/wiki/Kenny_McCormick",
+      "source_type": "rights-holder wiki",
+      "assessment": "Describes the extended Kenny Dies / Red Sleigh Down arc and other appearances."
+    },
+    {
+      "id": "BESTFRIENDS",
+      "title": "Best Friends Forever guide",
+      "url": "https://southpark.cc.com/wiki/Best_Friends_Forever",
+      "source_type": "rights-holder wiki",
+      "assessment": "Records Kenny riding the same Mine Shaft rollercoaster and describes the episode’s Emmy."
+    },
+    {
+      "id": "WARCRAFT",
+      "title": "Blizzard helped make the Warcraft episode",
+      "url": "https://southpark.cc.com/blog/2015/04/21/fan-question-is-it-true-blizzard-entertainment-helped-with-the-warcraft-episode",
+      "source_type": "rights-holder editorial",
+      "assessment": "Studio states Blizzard staff helped shoot in-game material and describes a directed crowd scene."
+    },
+    {
+      "id": "UBIPOLICY",
+      "title": "Ubisoft Video Policy",
+      "url": "https://www.ubisoft.com/legal/documents/VideoPolicy/en-INTL",
+      "source_type": "game publisher policy",
+      "assessment": "Conditional policy for Ubisoft-owned footage; separate licensed music and third-party content need their own clearance. Not a general South Park TV licence."
+    },
+    {
+      "id": "POSTPRESS",
+      "title": "Return of COVID official announcement",
+      "url": "https://southpark.cc.com/news/x6lqp2/the-exclusive-event-continues-south-park-post-covid-the-return-of-covid-is-coming-to-paramount-thursday-december-16",
+      "source_type": "rights-holder editorial",
+      "assessment": "2021 announcement identifies the two exclusive streaming events. Present-day availability may differ by territory."
+    },
+    {
+      "id": "CARTMANCLIP",
+      "title": "Cartman Joins NAMBLA baby Kenny clip page",
+      "url": "https://southpark.cc.com/clips/152078/new-kenny",
+      "source_type": "rights-holder clip page",
+      "assessment": "Linked from the rebirth FAQ; availability and exact contents must be verified before use."
+    },
+    {
+      "id": "S06CAT",
+      "title": "Comedy Central season 6 catalog",
+      "url": "https://southpark.cc.com/seasons/south-park/4kea2v/season-6",
+      "source_type": "rights-holder catalog",
+      "assessment": "Lists Jared E01, Asspen E02, Freak Strike E03, Fun With Veal E04 in this player."
+    },
+    {
+      "id": "GOOBPLAYER",
+      "title": "Goobacks official player",
+      "url": "https://southpark.cc.com/episodes/n6dj9t/south-park-goobacks-season-8-ep-7",
+      "source_type": "rights-holder catalog",
+      "assessment": "Player E07; production code 0806. Listed as unavailable when searched; no playback checked."
+    },
+    {
+      "id": "MOVIEHISTORY",
+      "title": "South Park film: Kenny unhooded",
+      "url": "https://southpark.wiki.gg/wiki/Kenny_McCormick",
+      "source_type": "fan archive",
+      "assessment": "Character article is a lead for film unhooded appearance; do not claim voice actor without primary corroboration."
+    },
+    {
+      "id": "FREEHATCLIP",
+      "title": "Free Hat fake re-release clip",
+      "url": "https://southpark.cc.com/video-clips/e721lh/south-america-re-release-of-episode-1-south-park",
+      "source_type": "rights-holder clip page",
+      "assessment": "Official fake-re-release clip page; unavailable when retrieved, playback not checked."
+    },
+    {
+      "id": "FREEHATGUIDE",
+      "title": "Free Hat guide",
+      "url": "https://southpark.cc.com/wiki/Free_Hat",
+      "source_type": "rights-holder wiki",
+      "assessment": "Describes fake pilot re-release commercial and live-action creator appearance."
+    },
+    {
+      "id": "HANDGUIDE",
+      "title": "Do the Handicapped Go to Hell? guide",
+      "url": "https://southpark.cc.com/wiki/Do_the_Handicapped_Go_to_Hell%3F",
+      "source_type": "rights-holder wiki",
+      "assessment": "Describes Satan and Saddam reunion in the two-part 2000 TV story."
+    },
+    {
+      "id": "UKTV",
+      "title": "UK South Park viewing directory",
+      "url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "source_type": "availability directory",
+      "assessment": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "UKPOST",
+      "title": "UK Return of Covid viewing directory",
+      "url": "https://www.justwatch.com/uk/movie/south-park-post-covid-the-return-of-covid",
+      "source_type": "availability directory",
+      "assessment": "Provider listings change; no footage reproduction licence."
+    },
+    {
+      "id": "EGGSMARG",
+      "title": "Margaritaville fan report",
+      "url": "https://eeggs.com/items/1256.html",
+      "source_type": "fan screenshot archive",
+      "assessment": "Specific still available; its claim of an alien in every episode is false."
+    },
+    {
+      "id": "EPCOW",
+      "title": "Cow Days official player",
+      "url": "https://southpark.cc.com/episodes/4xxqgo/south-america-cow-days-season-2-ep-13",
+      "source_type": "rights-holder catalog",
+      "assessment": "Listed unavailable on retrieval; target limo not played. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPSPOOKY",
+      "title": "Spookyfish official player",
+      "url": "https://southpark.cc.com/episodes/973coq/south-america-spookyfish-season-2-ep-15",
+      "source_type": "rights-holder catalog",
+      "assessment": "Listed unavailable on retrieval; target seam not played. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPELEPHANT",
+      "title": "An Elephant Makes Love to a Pig official player",
+      "url": "https://southpark.cc.com/episodes/2ly7rt/south-america-an-elephant-makes-love-to-a-pig-season-1-ep-5",
+      "source_type": "rights-holder catalog",
+      "assessment": "Listed unavailable on retrieval; target cafeteria not played. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPCHER",
+      "title": "Cherokee Hair Tampons official player",
+      "url": "https://southpark.cc.com/episodes/dgwub0/south-america-cherokee-hair-tampons-season-4-ep-6",
+      "source_type": "rights-holder catalog",
+      "assessment": "Player calls it E06; listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPTWEEK",
+      "title": "Tweek vs Craig official player",
+      "url": "https://southpark.cc.com/episodes/7efemk/south-america-tweek-vs-craig-season-3-ep-5",
+      "source_type": "rights-holder catalog",
+      "assessment": "Player E05; unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPTOWELIE",
+      "title": "Towelie official player",
+      "url": "https://southpark.cc.com/episodes/l23dim/south-park-towelie-season-5-ep-7",
+      "source_type": "rights-holder catalog",
+      "assessment": "Player E07; unavailable on retrieval. Paramount lists E08. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPMYST",
+      "title": "Mysterion Rises official player",
+      "url": "https://southpark.cc.com/episodes/2lhwyz/south-america-mysterion-rises-season-14-ep-12",
+      "source_type": "rights-holder catalog",
+      "assessment": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EP201",
+      "title": "201 official player",
+      "url": "https://southpark.cc.com/episodes/wrosbx/south-america-201-season-14-ep-6",
+      "source_type": "rights-holder catalog",
+      "assessment": "Restricted; page says unavailable on retrieval. Do not seek unauthorized copies. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPSCOTT",
+      "title": "Scott Tenorman Must Die official player",
+      "url": "https://southpark.cc.com/episodes/yf32xo/south-america-scott-tenorman-must-die-season-5-ep-4",
+      "source_type": "rights-holder catalog",
+      "assessment": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPFIX",
+      "title": "The Big Fix official player",
+      "url": "https://southpark.cc.com/episodes/m339tu/south-park-the-big-fix-season-25-ep-2",
+      "source_type": "rights-holder catalog",
+      "assessment": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPGOTH",
+      "title": "Goth Kids 3 official player",
+      "url": "https://southpark.cc.com/episodes/ski9r6/south-park-goth-kids-3-dawn-of-the-posers-season-17-ep-4",
+      "source_type": "rights-holder catalog",
+      "assessment": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPTWEEKX",
+      "title": "Tweek x Craig official player",
+      "url": "https://southpark.cc.com/episodes/x4lqr3/south-america-tweek-x-craig-season-19-ep-6",
+      "source_type": "rights-holder catalog",
+      "assessment": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EPLAND",
+      "title": "Cartmanland official player",
+      "url": "https://southpark.cc.com/episodes/zm98ei/south-america-cartmanland-season-5-ep-5",
+      "source_type": "rights-holder catalog",
+      "assessment": "Listed unavailable on retrieval; player E05 versus Paramount E06. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "UKPOST1",
+      "title": "UK Post Covid viewing directory",
+      "url": "https://www.justwatch.com/uk/movie/south-park-post-covid",
+      "source_type": "availability directory",
+      "assessment": "UK provider listing; changes with time and territory; no reproduction permission."
+    },
+    {
+      "id": "UBISTICK",
+      "title": "Stick of Truth official store",
+      "url": "https://www.ubisoft.com/en-gb/games/south-park-the-stick-of-truth",
+      "source_type": "game publisher catalog",
+      "assessment": "Official game product page; owning access is not a blanket capture/republication licence."
+    },
+    {
+      "id": "UBIFRACT",
+      "title": "Fractured but Whole official store",
+      "url": "https://www.ubisoft.com/en-gb/games/south-park-the-fractured-but-whole",
+      "source_type": "game publisher catalog",
+      "assessment": "Official product listing, regional availability varies; not a licence for TV or third-party music."
+    },
+    {
+      "id": "SNOWSTEAM",
+      "title": "Snow Day! Steam product listing",
+      "url": "https://store.steampowered.com/app/1214650/SOUTH_PARK_SNOW_DAY/",
+      "source_type": "licensed game store",
+      "assessment": "Steam product listing for the THQ Nordic game; retrieval encountered an age gate. Account, regional availability and terms vary; purchasing is not permission to republish gameplay."
+    },
+    {
+      "id": "PARAMOUNT27",
+      "title": "Sermon on the Mount licensed episode listing",
+      "url": "https://www.paramountplus.com/shows/video/ZHo8g17D4TLelzXxoi3CS1afCu5Kisoc/",
+      "source_type": "licensed streaming catalog",
+      "assessment": "Paramount+ identifies S27E01. Subscription, region and reuse restrictions apply; playback not tested."
+    },
+    {
+      "id": "CANCELGUIDE",
+      "title": "Cancelled episode guide",
+      "url": "https://southpark.cc.com/wiki/Cancelled",
+      "source_type": "rights-holder wiki",
+      "assessment": "Production code 0704; U.S. air order S07E01."
+    },
+    {
+      "id": "AWESOMGUIDE",
+      "title": "AWESOM-O episode guide",
+      "url": "https://southpark.cc.com/wiki/AWESOM-O",
+      "source_type": "rights-holder wiki",
+      "assessment": "Production code 0802; U.S. air order S08E05."
+    }
+  ]
+}

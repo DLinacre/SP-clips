@@ -1,0 +1,9 @@
+# Local caches, downloaded dependencies and models are not repository assets.
+.cache/
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Large review renders stay in the workspace, not ordinary Git history.
+production/episode-001/export/*.mp4

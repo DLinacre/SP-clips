@@ -1,0 +1,186 @@
+{
+  "project": "LIN4CRE — Episode 001",
+  "title": "15 South Park Secrets You Probably Never Noticed",
+  "edition": "original-graphics review cut; not cleared for publication",
+  "sections": [
+    {
+      "id": "hook", "number": null, "title": "The clues hiding in plain sight", "label": "15 SECRETS / ONE TOWN", "year": "1997—2022", "motif": "scan", "evidence": "A paper pilot. A secret identity. A family tree.",
+      "sentences": [
+        "A hidden alien in a laboratory.",
+        "A death that refuses to stay permanent.",
+        "A family secret that makes one infamous dinner even darker.",
+        "But some South Park secrets aren't quite what the internet says. Let's investigate."
+      ]
+    },
+    {
+      "id": "01", "number": 1, "title": "The alien in the test tube", "label": "THE LABORATORY VISITOR", "year": "2001", "motif": "lab", "evidence": "Towelie  •  production 0508",
+      "sentences": [
+        "Start with the episode Towelie, and a detail almost swallowed by the chaos.",
+        "The official episode guide says an alien is hidden on one of the test tube towels behind the commander.",
+        "That's not the alien character driving the plot. It's a small background design, easy to miss while the scene demands your attention elsewhere.",
+        "We've checked the studio's description, not a playable copy of the episode. So our diagram is an illustration, not a freeze frame or proof of the exact pixels."
+      ],
+      "locator": "Towelie; S5, production 0508; behind the commander, test-tube towel. Source timecode not verified.",
+      "sources": ["https://southpark.cc.com/wiki/Towelie_(episode)"], "status": "studio guide; no release playback", "visual": "Original schematic of three lab tubes; search ring highlights a generic symbol. Replace with a verified, specifically cleared scene only after playback.", "edit": "Wide diagram, slow push, then highlight; label ORIGINAL ILLUSTRATION.", "sfx": "quiet original scan pulse"
+    },
+    {
+      "id": "02", "number": 2, "title": "A visitor behind the wheel", "label": "THE LIMO DRIVER", "year": "1998", "motif": "car", "evidence": "Cow Days  •  production 0213",
+      "sentences": [
+        "In Cow Days, the studio points to another Visitor, this time driving a limousine.",
+        "It's the sort of joke that doesn't stop the story to announce itself. The clue is in the frame: you have to look past whoever is talking.",
+        "South Park Studios published a still with its answer. It also mentions a Visitor among the pageant crowd in Dead Celebrities.",
+        "The still supports the description, but it isn't permission to reuse the image. And an episode or clip page is not the same thing as watching the scene."
+      ],
+      "locator": "Cow Days; S2, production 0213; limousine driver. Companion example: Dead Celebrities; S13, production 1308; pageant audience. Source timecodes not verified.",
+      "sources": ["https://southpark.cc.com/news/x7pyvh/fan-question-is-it-true-there-s-an-alien-hidden-in-every-episode"], "status": "studio FAQ and published Cow Days still; no release playback", "visual": "Original limousine silhouette with generic driver marker; separate crowd dots for the companion example.", "edit": "Reveal driver marker by a moving scan line, then cut to pageant dots.", "sfx": "soft original tick"
+    },
+    {
+      "id": "03", "number": 3, "title": "The alien-every-episode myth", "label": "NOT EVERY EPISODE", "year": "2008 / 2009", "motif": "grid", "evidence": "Two different studio promotions",
+      "sentences": [
+        "Here's the twist: the studio says there isn't a hidden alien in every episode.",
+        "In 2008, it deliberately hid one in each of the first seven episodes of season twelve for a competition.",
+        "A separate 2009 promotion told viewers to search the Wednesday television broadcast. During that entry period, the website version didn't include that contest alien.",
+        "That warning describes a particular promotion, not every current stream or disc. The real secret is that the rules changed with the release."
+      ],
+      "locator": "Season 12 first seven episodes: 2008 contest; 2009 mid-season broadcast contest. Specific episode and source timecodes not established by the notices.",
+      "sources": ["https://southpark.cc.com/news/x7pyvh/fan-question-is-it-true-there-s-an-alien-hidden-in-every-episode", "https://southpark.cc.com/news/a9aaly/find-the-aliens-in-season-12", "https://southpark.cc.com/news/tk5sk7/become-a-south-park-citizen"], "status": "contemporary studio announcements; versions not checked", "visual": "Original seven-box grid and separate broadcast/site comparison card.", "edit": "Mark seven boxes, then switch to dated 2009 labels; never imply present-day availability.", "sfx": "seven muted original clicks"
+    },
+    {
+      "id": "04", "number": 4, "title": "The villain with a script-only name", "label": "THE EVIL TOWEL IS GARY", "year": "2001", "motif": "file", "evidence": "Towelie  •  behind-the-scenes guide",
+      "sentences": [
+        "The same Towelie episode hides another detail, but not in the picture.",
+        "The more advanced evil towel has no name in the episode, according to the studio's production notes. In the script and among the crew, though, he was called Gary.",
+        "It's a tiny piece of production trivia, and a useful distinction: an internal name isn't automatically something the characters say on screen.",
+        "The guide also describes Towelie as a joke about making a deliberately ridiculous character and immediately selling merchandise."
+      ],
+      "locator": "Towelie; S5, production 0508; evil towel in finale; studio script/crew note. No source timecode.",
+      "sources": ["https://southpark.cc.com/wiki/Towelie_(episode)"], "status": "studio production note; script image and episode not inspected", "visual": "Original script-page motif; typographic reveal GARY, followed by a mock product-tag graphic.", "edit": "Type-on name, stamp SCRIPT NAME, then slide to generic product tag.", "sfx": "original paper tap"
+    },
+    {
+      "id": "05", "number": 5, "title": "The deliberately visible seam", "label": "A FAKE SPLIT SCREEN", "year": "1998", "motif": "split", "evidence": "Spookyfish  •  production 0215",
+      "sentences": [
+        "In Spookyfish, Cartman meets a much nicer double from a parallel world.",
+        "When the two share the screen, the studio guide says there's a deliberately visible seam down the middle.",
+        "It's a salute to old film tricks, where the same actor appeared twice by combining two halves of a shot.",
+        "That makes the apparent mistake part of the joke: a digital cartoon pretending to have the limitations of a much older production."
+      ],
+      "locator": "Spookyfish; S2, production 0215; scenes with Cartman and his double. Source timecode not verified.",
+      "sources": ["https://southpark.cc.com/wiki/Spookyfish"], "status": "studio guide; published still previously inspected, release not played", "visual": "Original symmetrical cut-paper shapes separated by a deliberately obvious central seam; no character likeness.", "edit": "Slow lateral push; brighten seam; label RECREATED CONCEPT.", "sfx": "original splice click"
+    },
+    {
+      "id": "06", "number": 6, "title": "The paper that never quite disappeared", "label": "REAL PAPER → DIGITAL", "year": "1997 / 2013", "motif": "paper", "evidence": "Pilot  •  studio production FAQ",
+      "sentences": [
+        "The construction paper look is real, but the production method changed almost immediately.",
+        "South Park Studios says actual construction paper was used for the pilot, Cartman Gets an Anal Probe. After that, the show moved to computers.",
+        "The paper textures from the pilot were scanned for the digital workflow. In its 2013 answer, the studio said those same textures were still in use.",
+        "So a modern frame can carry the texture of an old craft without being animated from fresh paper cutouts."
+      ],
+      "locator": "Cartman Gets an Anal Probe; S1E1, production 0101. Studio FAQ dated 2013; no claim of current software or textures.",
+      "sources": ["https://southpark.cc.com/news/712d55/faq-do-you-still-use-construction-paper-to-animate-the-show"], "status": "studio production FAQ, dated 2013", "visual": "Original paper swatches feed a scanner icon, then become vector rectangles.", "edit": "Match-cut paper swatch to digital grid; retain dated source label.", "sfx": "original soft paper rustle"
+    },
+    {
+      "id": "07", "number": 7, "title": "A scene rescued from the pilot", "label": "CUT FROM THE PILOT", "year": "1997", "motif": "timeline", "evidence": "An Elephant Makes Love to a Pig  •  0105",
+      "sentences": [
+        "One early scene has an even more direct connection to that pilot.",
+        "The studio's historical guide says a cafeteria scene with the boys and Pip was made for the first episode, then cut for time.",
+        "It later appeared in An Elephant Makes Love to a Pig. The guide even points viewers toward its rougher animation.",
+        "That's not a claim that the entire later episode was made of leftovers. It's one specific scene with an unusually long journey to air."
+      ],
+      "locator": "An Elephant Makes Love to a Pig; S1E5, production 0105; cafeteria scene with boys and Pip. Original pilot-to-episode comparison not viewed.",
+      "sources": ["https://southpark.cc.com/w/index.php?title=An_Elephant_Makes_Love_to_a_Pig&oldid=9"], "status": "historical studio guide; edit history and release not played", "visual": "Original timeline from PILOT CUT to EPISODE 5 with a labelled scene card.", "edit": "Slide one card along a two-stop timeline, not a reconstruction of the animation.", "sfx": "soft original slide"
+    },
+    {
+      "id": "08", "number": 8, "title": "Shelley's missing fire gag", "label": "THE SCENE THAT WAS CUT", "year": "1997", "motif": "cut", "evidence": "Shelley  •  studio guide",
+      "sentences": [
+        "That same episode introduces Stan's sister Shelley, and the production notes describe a gag that didn't survive.",
+        "According to the guide, the original plan had Shelley douse Stan in an accelerant and set him on fire. The network objected over concerns about imitation, so the fire scene was removed.",
+        "The guide says a remaining puddle is a trace of that discarded idea. We haven't inspected the released scene, so treat that last detail as the studio's account rather than our own frame-by-frame finding."
+      ],
+      "locator": "An Elephant Makes Love to a Pig; S1E5, production 0105; Shelley/Stan scene. Alleged remaining puddle not checked in playback; no source timecode.",
+      "sources": ["https://southpark.cc.com/w/index.php?title=An_Elephant_Makes_Love_to_a_Pig&oldid=9"], "status": "historical studio guide only; no released-scene inspection", "visual": "Original storyboard sheet with a removed-frame cross; no depiction of harm.", "edit": "Stamp CUT, then fade to the caveat SOURCE ACCOUNT.", "sfx": "muted original pencil tap"
+    },
+    {
+      "id": "09", "number": 9, "title": "Cartman's other pet", "label": "FLUFFY RETURNS", "year": "1997 → 2000", "motif": "tag", "evidence": "Fluffy  •  studio character guide",
+      "sentences": [
+        "Cartman's cat tends to get the attention, but his pet pig has a longer trail than you might expect.",
+        "The official character guide identifies Fluffy as female and lists her debut in An Elephant Makes Love to a Pig. It also lists Cherokee Hair Tampons as a later appearance.",
+        "That gives us a documented return, not a verified shot. Fan transcripts suggest a more precise location, but without playback we won't pretend we've found the frame."
+      ],
+      "locator": "An Elephant Makes Love to a Pig, S1E5/prod 0105; Cherokee Hair Tampons, S4/prod 0407. Exact return shot unverified.",
+      "sources": ["https://southpark.cc.com/w/index.php/Fluffy", "https://southpark.cc.com/wiki/Cherokee_Hair_Tampons"], "status": "studio character guide; later shot not viewed", "visual": "Original pet-tag silhouette connected to two dated episode cards; no character recreation.", "edit": "Tag swings gently from first episode to second, then show FRAME NOT VERIFIED.", "sfx": "small original chime"
+    },
+    {
+      "id": "10", "number": 10, "title": "Craig's family tradition", "label": "IT RUNS IN THE FAMILY", "year": "1999", "motif": "family", "evidence": "Tweek vs. Craig  •  production 0304",
+      "sentences": [
+        "Craig's habit of giving people the middle finger isn't just a Craig thing.",
+        "The studio guide for Tweek versus Craig says his parents and little sister make their first appearance there, and the whole family shares the gesture.",
+        "It's a blink-and-you-miss-it way to tell a family story without stopping for a sentimental explanation. Craig's normal behaviour suddenly looks a lot more like a household tradition.",
+        "The guide uses production number zero three zero four; some streaming catalogues order the episode differently."
+      ],
+      "locator": "Tweek vs. Craig; S3, production 0304; family appearances. Playback/timecode unverified; platform ordering varies.",
+      "sources": ["https://southpark.cc.com/w/index.php/Tweek_Vs._Craig"], "status": "studio episode guide; no release playback", "visual": "Four generic nameplates joined by a branching family line; gesture represented only by a text label.", "edit": "Reveal branches one by one; display production code, not a disputed player number.", "sfx": "four soft original clicks"
+    },
+    {
+      "id": "11", "number": 11, "title": "From a fight to a relationship", "label": "TWEEK + CRAIG", "year": "1999 → 2015", "motif": "timeline", "evidence": "Two episodes, sixteen years apart",
+      "sentences": [
+        "That 1999 story has an unexpected sequel in the show's history.",
+        "Tweek and Craig are pushed into a fight by the other boys. Sixteen years later, Tweek x Craig turns a rumoured relationship and fan art into the centre of a new episode.",
+        "According to the studio guide, they initially stage a breakup, then reconcile and hold hands.",
+        "It's a dramatic change in their story, not evidence they were secretly a couple throughout every intervening episode."
+      ],
+      "locator": "Tweek vs. Craig, S3/prod 0304; Tweek x Craig, S19E6/prod 1906. 1999 fight and 2015 reconciliation; no source timecodes.",
+      "sources": ["https://southpark.cc.com/w/index.php/Tweek_Vs._Craig", "https://southpark.cc.com/wiki/Tweek_x_Craig", "https://southpark.cc.com/news/pbttyf/episode-1906-tweek-x-craig-press-release"], "status": "studio episode guides and 2015 press release; no playback", "visual": "Original 1999 versus 2015 timeline with neutral circular name markers.", "edit": "Move from opposing markers to adjacent markers; source label stays visible.", "sfx": "original understated transition"
+    },
+    {
+      "id": "12", "number": 12, "title": "The name the website changed", "label": "TOKEN → TOLKIEN", "year": "2019 → 2022", "motif": "file", "evidence": "The Big Fix  •  wiki revision history",
+      "sentences": [
+        "In The Big Fix, Stan discovers that his classmate's name is Tolkien, after the author.",
+        "The episode treats the misunderstanding as if everyone else knew. But the show's own website gives away the real-world change.",
+        "A comparison of archived wiki revisions shows the earlier character page using Token and a later version changed to Tolkien.",
+        "That's evidence of a revision, not proof every old copy was always spelled the new way. The comedy works because the audience is being invited into the retcon."
+      ],
+      "locator": "The Big Fix; S25E2/prod 2502. Studio character wiki revisions 2019 and 2022; historical page comparison, not playback.",
+      "sources": ["https://southpark.cc.com/wiki/The_Big_Fix", "https://southpark.cc.com/w/index.php?title=Tolkien_Black&diff=22386&oldid=20288", "https://comicbook.com/tv-shows/feature/4-years-ago-south-parks-longest-joke-changed-a-fan-favorite-character-after-two-decades-and-it-worked/"], "status": "studio wiki revision plus reporting; episode not played", "visual": "Original edit-history card with old and new spellings, dates and labelled revision arrows.", "edit": "Cross out old spelling and reveal new; preserve 2019/2022 dates.", "sfx": "original keyboard tick"
+    },
+    {
+      "id": "13", "number": 13, "title": "Kenny's life, death and memory problem", "label": "THE KENNY EXCEPTION", "year": "2000 → 2010", "motif": "loop", "evidence": "Cartman Joins NAMBLA  •  Mysterion Rises",
+      "sentences": [
+        "Kenny's returns eventually became more than a running joke.",
+        "In Cartman Joins NAMBLA, his mother gives birth to another Kenny after he dies. A decade later, Mysterion Rises connects Kenny's superhero identity to his inability to stay dead.",
+        "The guide describes Kenny's frustration that people don't remember his deaths. But don't turn that into an airtight rule for every episode.",
+        "In Cartmanland, for example, Cartman acknowledges that Kenny dies repeatedly. South Park changes its own rules when a different joke needs them."
+      ],
+      "locator": "Cartman Joins NAMBLA, S4/prod 0406; Mysterion Rises, S14E12/prod 1412; Cartmanland, S5/prod 0506. Release timecodes not verified.",
+      "sources": ["https://southpark.cc.com/news/cflsfq/fan-question-what-was-that-episode-with-baby-kenny", "https://southpark.cc.com/wiki/Mysterion_Rises", "https://southpark.cc.com/wiki/Cartmanland"], "status": "studio FAQ and episode guides; no playback", "visual": "Original circular death-return arrow; MYSTERION identity card and an EXCEPTION flag for Cartmanland.", "edit": "Build the loop, then interrupt it with the exception card.", "sfx": "original low pulse and reverse tick"
+    },
+    {
+      "id": "14", "number": 14, "title": "Cartman's worst family connection", "label": "THE TENORMAN REVEAL", "year": "2001 → 2010", "motif": "family", "evidence": "Scott Tenorman Must Die  •  201",
+      "sentences": [
+        "One of Cartman's most notorious revenge schemes becomes even worse in hindsight.",
+        "In Scott Tenorman Must Die, Cartman's plan leads Scott's parents to a farmer, who shoots them. Cartman then serves Scott chili made from their bodies.",
+        "Nine years later, the episode 201 reveals that Scott's father, Jack Tenorman, was also Cartman's father. Scott is his half-brother.",
+        "Cartman didn't personally pull the trigger, and the relationship was a later retcon. The studio itself connects the two stories in its answer about Cartman's father."
+      ],
+      "locator": "Scott Tenorman Must Die, S5/prod 0501; 201, S14E6/prod 1406. Farmer shooting and paternity reveal; restricted episode not played; no source timecodes.",
+      "sources": ["https://southpark.cc.com/wiki/Scott_Tenorman_Must_Die", "https://southpark.cc.com/wiki/201", "https://southpark.cc.com/news/or8g7w/fan-question-who-is-cartman-s-father"], "status": "studio FAQ and episode guides; 201 availability restricted, no playback", "visual": "Original family-tree diagram: Jack connects to Scott and Cartman; separate arrow to farmer.", "edit": "Reveal family links after 2001 event card; label 2010 RETCON.", "sfx": "original low impact"
+    },
+    {
+      "id": "15", "number": 15, "title": "The six-day schedule finally broke", "label": "WHEN THE LIGHTS WENT OUT", "year": "2008 → 2013", "motif": "clock", "evidence": "Super Fun Time  •  Goth Kids 3",
+      "sentences": [
+        "The final secret isn't hidden inside an episode. It's hidden in the schedule that makes an episode possible.",
+        "The studio documented Super Fun Time going from production to broadcast in six days in 2008. That speed lets the series respond to current events, but it leaves very little room for disaster.",
+        "In 2013, a power outage knocked the production computers offline for hours. Variety reported that Goth Kids 3 missed its intended air date, and a repeat of Scott Tenorman Must Die filled the slot.",
+        "Even a show built to work at the last minute can run out of time."
+      ],
+      "locator": "Super Fun Time, S12E7/prod 1207, 2008 studio production record; Goth Kids 3: Dawn of the Posers, S17E4/prod 1704, 2013 Variety report. No footage timecodes.",
+      "sources": ["https://southpark.cc.com/news/k8423e/six-days-to-south-park-behind-the-scenes", "https://variety.com/2013/tv/news/south-park-misses-episode-deadline-due-to-power-outage-1200732465/"], "status": "contemporary studio notice and independent trade reporting", "visual": "Original six-day calendar collapses into a power-off icon and dated broadcast schedule.", "edit": "Count six blocks, hard cut to power symbol, then show replacement title.", "sfx": "original ticking followed by soft power-down"
+    },
+    {
+      "id": "outro", "number": null, "title": "Keep looking", "label": "WHICH ONE DID YOU SPOT?", "year": "LIN4CRE", "motif": "scan", "evidence": "Sources and episode titles in the description",
+      "sentences": [
+        "Which of these did you already know, and which one sent you back to the episode guide?",
+        "Tell us in the comments. For more carefully checked details, subscribe to LIN4CRE. And remember: a good secret deserves a source."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1581 @@
+{
+  "schema_version": "1.0",
+  "research_as_of": "2026-11-28",
+  "note": "Title and production code are more stable identifiers than platform episode numbers; null means unresolved or not applicable. Entries include films, specials, and games. Legal access links do not grant reuse rights.",
+  "episodes": [
+    {
+      "id": "E101",
+      "title": "Cartman Gets an Anal Probe",
+      "media_type": "television episode",
+      "season": 1,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0101",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php/Cartman_Gets_an_Anal_Probe"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "E105",
+      "title": "An Elephant Makes Love to a Pig",
+      "media_type": "television episode",
+      "season": 1,
+      "episode_number": 5,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0105",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=An_Elephant_Makes_Love_to_a_Pig&oldid=9"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/2ly7rt/south-america-an-elephant-makes-love-to-a-pig-season-1-ep-5",
+      "legal_access_note": "Listed unavailable on retrieval; target cafeteria not played. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EVOL",
+      "title": "Volcano",
+      "media_type": "television episode",
+      "season": 1,
+      "episode_number": null,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0103",
+      "numbering_note": "Paramount S01E02 / CC player and wiki S01E03; conflicting dates Aug 20 and Aug 27.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Volcano&oldid=3779"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EPINK",
+      "title": "Pinkeye",
+      "media_type": "television episode",
+      "season": 1,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0107",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Pinkeye"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EDAM",
+      "title": "Damien",
+      "media_type": "television episode",
+      "season": 1,
+      "episode_number": 10,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0108",
+      "numbering_note": "Air/player E10; official wiki uses production-order E08.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://www.paramountplus.com/shows/south-park/episodes/1/"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ETOM",
+      "title": "Tom's Rhinoplasty",
+      "media_type": "television episode",
+      "season": 1,
+      "episode_number": 11,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0111",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EMECH",
+      "title": "Mecha-Streisand",
+      "media_type": "television episode",
+      "season": 1,
+      "episode_number": 12,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0112",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EMOM1",
+      "title": "Cartman's Mom Is a Dirty Slut",
+      "media_type": "television episode",
+      "season": 1,
+      "episode_number": 13,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0113",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Cartman%27s_Mom_Is_a_Dirty_Slut&oldid=14542"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EMOM2",
+      "title": "Cartman's Mom Is Still a Dirty Slut",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 2,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0202",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Cartman%27s_Mom_Is_Still_a_Dirty_Slut"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ECHICK",
+      "title": "Chickenlover",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 3,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0203",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Chickenlover"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ETENNIS",
+      "title": "Conjoined Fetus Lady",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 5,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0205",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Conjoined_Fetus_Lady"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESUMMER",
+      "title": "Summer Sucks",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 8,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0208",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Summer_Sucks"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESALTY",
+      "title": "Chef's Chocolate Salty Balls",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 9,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0209",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Chef%27s_Chocolate_Salty_Balls"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EROGER",
+      "title": "Roger Ebert Should Lay Off the Fatty Foods",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 11,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0211",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Roger_Ebert_Should_Lay_Off_the_Fatty_Foods"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ECOW",
+      "title": "Cow Days",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 13,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0213",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Cow_Days"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/4xxqgo/south-america-cow-days-season-2-ep-13",
+      "legal_access_note": "Listed unavailable on retrieval; target limo not played. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "ECHEFAID",
+      "title": "Chef Aid",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 14,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0214",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESPOOKY",
+      "title": "Spookyfish",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 15,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0215",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Spookyfish"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/973coq/south-america-spookyfish-season-2-ep-15",
+      "legal_access_note": "Listed unavailable on retrieval; target seam not played. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EMANSON",
+      "title": "Merry Christmas Charlie Manson!",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 16,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0216",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EGNOMES",
+      "title": "Gnomes",
+      "media_type": "television episode",
+      "season": 2,
+      "episode_number": 17,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0217",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ECOMB",
+      "title": "Spontaneous Combustion",
+      "media_type": "television episode",
+      "season": 3,
+      "episode_number": 2,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0302",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Spontaneous_Combustion"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ETWEEK",
+      "title": "Tweek Vs. Craig",
+      "media_type": "television episode",
+      "season": 3,
+      "episode_number": 5,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0304",
+      "numbering_note": "CC player E05; official wiki/production E04.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php/Tweek_Vs._Craig"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/7efemk/south-america-tweek-vs-craig-season-3-ep-5",
+      "legal_access_note": "Player E05; unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "ECATORGY",
+      "title": "Cat Orgy",
+      "media_type": "television episode",
+      "season": 3,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0307",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/7ej88a/fan-question-did-cartman-s-cat-change-sex"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EHOOK",
+      "title": "Hooked on Monkey Fonics",
+      "media_type": "television episode",
+      "season": 3,
+      "episode_number": 12,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0313",
+      "numbering_note": "CC player E12; official wiki/production E13.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Hooked_on_Monkey_Fonics"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EPRE",
+      "title": "Cartman Joins NAMBLA",
+      "media_type": "television episode",
+      "season": 4,
+      "episode_number": 5,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0406",
+      "numbering_note": "CC player E05; official wiki/production E06.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/cflsfq/fan-question-what-was-that-episode-with-baby-kenny"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ECHER",
+      "title": "Cherokee Hair Tampons",
+      "media_type": "television episode",
+      "season": 4,
+      "episode_number": 6,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0407",
+      "numbering_note": "CC player E06; official wiki/production E07.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Cherokee_Hair_Tampons"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/dgwub0/south-america-cherokee-hair-tampons-season-4-ep-6",
+      "legal_access_note": "Player calls it E06; listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "ENAN",
+      "title": "Chef Goes Nanners",
+      "media_type": "television episode",
+      "season": 4,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0408",
+      "numbering_note": "CC player E07; official wiki/production E08.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Chef_Goes_Nanners"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EFINGER",
+      "title": "Something You Can Do with Your Finger",
+      "media_type": "television episode",
+      "season": 4,
+      "episode_number": 8,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0409",
+      "numbering_note": "Comedy Central player E08; wiki/production 0409.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EHAND",
+      "title": "Do the Handicapped Go to Hell?",
+      "media_type": "television episode",
+      "season": 4,
+      "episode_number": 9,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0410",
+      "numbering_note": "Comedy Central player E09; wiki/production 0410.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EPROBABLY",
+      "title": "Probably",
+      "media_type": "television episode",
+      "season": 4,
+      "episode_number": 10,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0411",
+      "numbering_note": "Comedy Central player E10; wiki/production 0411.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EHITS",
+      "title": "It Hits the Fan",
+      "media_type": "television episode",
+      "season": 5,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0502",
+      "numbering_note": "Paramount E01; official wiki/production E02.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/6vyha2/354-breayle-july-30-2001"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESUPER",
+      "title": "Super Best Friends",
+      "media_type": "television episode",
+      "season": 5,
+      "episode_number": 3,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0504",
+      "numbering_note": "Air-order E03; official wiki/production E04. Distribution restricted.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/6vyha2/354-breayle-july-30-2001"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESCOTT",
+      "title": "Scott Tenorman Must Die",
+      "media_type": "television episode",
+      "season": 5,
+      "episode_number": 4,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0501",
+      "numbering_note": "Paramount E04; official wiki/production E01.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Scott_Tenorman_Must_Die"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/yf32xo/south-america-scott-tenorman-must-die-season-5-ep-4",
+      "legal_access_note": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "ELAND",
+      "title": "Cartmanland",
+      "media_type": "television episode",
+      "season": 5,
+      "episode_number": 6,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0506",
+      "numbering_note": "Paramount E06; CC player E05.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Cartmanland"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/zm98ei/south-america-cartmanland-season-5-ep-5",
+      "legal_access_note": "Listed unavailable on retrieval; player E05 versus Paramount E06. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "ECONDOM",
+      "title": "Proper Condom Use",
+      "media_type": "television episode",
+      "season": 5,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0507",
+      "numbering_note": "Paramount E07; CC player E06.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Proper_Condom_Use"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ETOW",
+      "title": "Towelie",
+      "media_type": "television episode",
+      "season": 5,
+      "episode_number": 8,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0508",
+      "numbering_note": "Paramount E08; CC player E07.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Towelie_(episode)"
+      ],
+      "legal_access_url": "https://www.paramountplus.com/shows/video/tsIIVtV2C1bqj_KjlkhJxXXQSmCT1D4m/",
+      "legal_access_note": "Lists Towelie S5E8 and Cartmanland S5E6; subscription/region dependent; not a licence."
+    },
+    {
+      "id": "EKDIES",
+      "title": "Kenny Dies",
+      "media_type": "television episode",
+      "season": 5,
+      "episode_number": 13,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0513",
+      "numbering_note": "CC player may shift numbers because restricted episode is absent.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EBUTTERS5",
+      "title": "Butters' Very Own Episode",
+      "media_type": "television episode",
+      "season": 5,
+      "episode_number": 14,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0514",
+      "numbering_note": "CC player may shift numbers.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/qcfr0m/fan-question-what-are-the-names-of-all-the-boys-dads"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EJARED",
+      "title": "Jared Has Aides",
+      "media_type": "television episode",
+      "season": 6,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0602",
+      "numbering_note": "Air/player E01; official wiki/production E02.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Jared_Has_Aides"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EFREAK",
+      "title": "Freak Strike",
+      "media_type": "television episode",
+      "season": 6,
+      "episode_number": 3,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0601",
+      "numbering_note": "Paramount and CC player E03; official wiki/production E01.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EASSPEN",
+      "title": "Asspen",
+      "media_type": "television episode",
+      "season": 6,
+      "episode_number": 2,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0603",
+      "numbering_note": "Paramount and CC player E02; official wiki/production E03.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EVEAL",
+      "title": "Fun with Veal",
+      "media_type": "television episode",
+      "season": 6,
+      "episode_number": 4,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0605",
+      "numbering_note": "Air order E04; official wiki/production E05.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EFREE",
+      "title": "Free Hat",
+      "media_type": "television episode",
+      "season": 6,
+      "episode_number": 9,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0609",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EBIGDOUCHE",
+      "title": "The Biggest Douche in the Universe",
+      "media_type": "television episode",
+      "season": 6,
+      "episode_number": 15,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0615",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EFUTURE",
+      "title": "My Future Self n' Me",
+      "media_type": "television episode",
+      "season": 6,
+      "episode_number": 16,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0616",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ERED",
+      "title": "Red Sleigh Down",
+      "media_type": "television episode",
+      "season": 6,
+      "episode_number": 17,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0617",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ECANCEL",
+      "title": "Cancelled",
+      "media_type": "television episode",
+      "season": 7,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0704",
+      "numbering_note": "Air/player E01; official wiki/production 0704.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/video-clips/24cadc/south-america-we-re-all-famous",
+        "https://southpark.cc.com/wiki/Cancelled"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EKRAZY",
+      "title": "Krazy Kripples",
+      "media_type": "television episode",
+      "season": 7,
+      "episode_number": 2,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0702",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Krazy_Kripples"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EGOOB",
+      "title": "Goobacks",
+      "media_type": "television episode",
+      "season": 8,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0806",
+      "numbering_note": "Air/player E07; production 0806, not 0807.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery",
+        "https://southpark.cc.com/episodes/n6dj9t/south-park-goobacks-season-8-ep-7"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/n6dj9t/south-park-goobacks-season-8-ep-7",
+      "legal_access_note": "Player E07; production code 0806. Listed as unavailable when searched; no playback checked."
+    },
+    {
+      "id": "EMORE",
+      "title": "More Crap",
+      "media_type": "television episode",
+      "season": 11,
+      "episode_number": 9,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1109",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ELIST",
+      "title": "The List",
+      "media_type": "television episode",
+      "season": 11,
+      "episode_number": 14,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1114",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ETONSIL",
+      "title": "Tonsil Trouble",
+      "media_type": "television episode",
+      "season": 12,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1201",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/a9aaly/find-the-aliens-in-season-12"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EBRITNEY",
+      "title": "Britney's New Look",
+      "media_type": "television episode",
+      "season": 12,
+      "episode_number": 2,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1202",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/a9aaly/find-the-aliens-in-season-12"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EMAJOR",
+      "title": "Major Boobage",
+      "media_type": "television episode",
+      "season": 12,
+      "episode_number": 3,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1203",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/7ej88a/fan-question-did-cartman-s-cat-change-sex"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ECANADA",
+      "title": "Canada on Strike",
+      "media_type": "television episode",
+      "season": 12,
+      "episode_number": 4,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1204",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/a9aaly/find-the-aliens-in-season-12"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EEEK",
+      "title": "Eek, A Penis!",
+      "media_type": "television episode",
+      "season": 12,
+      "episode_number": 5,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1205",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Eek,_A_Penis!"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EOVER",
+      "title": "Over Logging",
+      "media_type": "television episode",
+      "season": 12,
+      "episode_number": 6,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1206",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/a9aaly/find-the-aliens-in-season-12"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESUPERFUN",
+      "title": "Super Fun Time",
+      "media_type": "television episode",
+      "season": 12,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1207",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/k8423e/six-days-to-south-park-behind-the-scenes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EPAN2",
+      "title": "Pandemic 2: The Startling",
+      "media_type": "television episode",
+      "season": 12,
+      "episode_number": 11,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1211",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Pandemic_2:_The_Startling"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ERING",
+      "title": "The Ring",
+      "media_type": "television episode",
+      "season": 13,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1301",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EMARG",
+      "title": "Margaritaville",
+      "media_type": "television episode",
+      "season": 13,
+      "episode_number": 3,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1303",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Margaritaville"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EPINE",
+      "title": "Pinewood Derby",
+      "media_type": "television episode",
+      "season": 13,
+      "episode_number": 6,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1306",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EDEADCELEB",
+      "title": "Dead Celebrities",
+      "media_type": "television episode",
+      "season": 13,
+      "episode_number": 8,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1308",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://www.cliqueclack.com/tv/2009/10/14/south-park-what-an-obscure-place-for-an-alien/"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EBUTTERSBITCH",
+      "title": "Butters' Bottom Bitch",
+      "media_type": "television episode",
+      "season": 13,
+      "episode_number": 9,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1309",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Butters%27_Bottom_Bitch"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EWTF",
+      "title": "W.T.F.",
+      "media_type": "television episode",
+      "season": 13,
+      "episode_number": 10,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1310",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESMURF",
+      "title": "Dances With Smurfs",
+      "media_type": "television episode",
+      "season": 13,
+      "episode_number": 13,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1313",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/hthwen/find-the-alien-contest-reminder-two-more-chances"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESEXUAL",
+      "title": "Sexual Healing",
+      "media_type": "television episode",
+      "season": 14,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1401",
+      "numbering_note": "Pre-broadcast announcement said winner likeness would appear in premiere opening; frame not verified.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/yhlhov/season-premiere-tonight"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EMYST",
+      "title": "Mysterion Rises",
+      "media_type": "television episode",
+      "season": 14,
+      "episode_number": 12,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1412",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Mysterion_Rises"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/2lhwyz/south-america-mysterion-rises-season-14-ep-12",
+      "legal_access_note": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "ECOON",
+      "title": "Coon vs. Coon & Friends",
+      "media_type": "television episode",
+      "season": 14,
+      "episode_number": 13,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1413",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/cflsfq/fan-question-what-was-that-episode-with-baby-kenny"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EINSHEEP",
+      "title": "Insheeption",
+      "media_type": "television episode",
+      "season": 14,
+      "episode_number": 10,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1410",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EOLD",
+      "title": "You're Getting Old",
+      "media_type": "television episode",
+      "season": 15,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1507",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.wiki.gg/wiki/Visitors/Gallery"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EFINDLOVE",
+      "title": "Cartman Finds Love",
+      "media_type": "television episode",
+      "season": 16,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1607",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Cartman_Finds_Love"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EGOTH",
+      "title": "Goth Kids 3: Dawn of the Posers",
+      "media_type": "television episode",
+      "season": 17,
+      "episode_number": 4,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1704",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Goth_Kids_3%3A_Dawn_of_the_Posers"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/ski9r6/south-park-goth-kids-3-dawn-of-the-posers-season-17-ep-4",
+      "legal_access_note": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EBLACK",
+      "title": "Black Friday",
+      "media_type": "television episode",
+      "season": 17,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1707",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/uzfz90/behind-the-scenes-of-black-friday"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ECISSY",
+      "title": "The Cissy",
+      "media_type": "television episode",
+      "season": 18,
+      "episode_number": 3,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1803",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php/The_Cissy"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ETWEEKX",
+      "title": "Tweek x Craig",
+      "media_type": "television episode",
+      "season": 19,
+      "episode_number": 6,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1906",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Tweek_x_Craig"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/x4lqr3/south-america-tweek-x-craig-season-19-ep-6",
+      "legal_access_note": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EBERRY",
+      "title": "Member Berries",
+      "media_type": "television episode",
+      "season": 20,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2001",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Member_Berries"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EFRAN",
+      "title": "Franchise Prequel",
+      "media_type": "television episode",
+      "season": 21,
+      "episode_number": 4,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2104",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Franchise_Prequel"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ECEREAL",
+      "title": "Nobody Got Cereal?",
+      "media_type": "television episode",
+      "season": 22,
+      "episode_number": 7,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2207",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Nobody_Got_Cereal"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESHOTS",
+      "title": "Shots!!!",
+      "media_type": "television episode",
+      "season": 23,
+      "episode_number": 3,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2303",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Shots%21%21%21"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EPAN",
+      "title": "The Pandemic Special",
+      "media_type": "television special",
+      "season": 24,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2401",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EVAX",
+      "title": "South ParQ Vaccination Special",
+      "media_type": "television special",
+      "season": 24,
+      "episode_number": 2,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2402",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EFIX",
+      "title": "The Big Fix",
+      "media_type": "television episode",
+      "season": 25,
+      "episode_number": 2,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2502",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=The_Big_Fix"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/m339tu/south-park-the-big-fix-season-25-ep-2",
+      "legal_access_note": "Listed unavailable on retrieval. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EDEEP",
+      "title": "Deep Learning",
+      "media_type": "television episode",
+      "season": 26,
+      "episode_number": 4,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2604",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Deep_Learning"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESERMON",
+      "title": "Sermon on the 'Mount",
+      "media_type": "television episode",
+      "season": 27,
+      "episode_number": 1,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2701",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Sermon_on_the_%27Mount"
+      ],
+      "legal_access_url": "https://www.paramountplus.com/shows/video/ZHo8g17D4TLelzXxoi3CS1afCu5Kisoc/",
+      "legal_access_note": "Paramount+ identifies S27E01. Subscription, region and reuse restrictions apply; playback not tested."
+    },
+    {
+      "id": "ECRAP",
+      "title": "The Crap Out",
+      "media_type": "television episode",
+      "season": 28,
+      "episode_number": 5,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2805",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/zj0nfp/the-crap-out"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ECITY",
+      "title": "City Endings",
+      "media_type": "television episode",
+      "season": 29,
+      "episode_number": 6,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "2906",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/seasons/south-park/u4jry6/season-29"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "MOVIE",
+      "title": "South Park: Bigger, Longer & Uncut",
+      "media_type": "feature film",
+      "season": null,
+      "episode_number": null,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": null,
+      "numbering_note": "1999 feature film; not a television season/episode.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php/South_Park:_Bigger,_Longer_%26_Uncut"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/movie/south-park-bigger-longer-and-uncut",
+      "legal_access_note": "Legal provider links; availability, subscriptions and prices change. No reuse permission."
+    },
+    {
+      "id": "POST",
+      "title": "South Park: Post Covid",
+      "media_type": "streaming event",
+      "season": null,
+      "episode_number": null,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": null,
+      "numbering_note": "2021 event 01, not a season-24 episode.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=SOUTH_PARK%3A_POST_COVID"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/movie/south-park-post-covid",
+      "legal_access_note": "UK provider listing; changes with time and territory; no reproduction permission."
+    },
+    {
+      "id": "RETURN",
+      "title": "South Park: Post Covid: The Return of Covid",
+      "media_type": "streaming event",
+      "season": null,
+      "episode_number": null,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": null,
+      "numbering_note": "2021 event 02, not a season-24 episode.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/SOUTH_PARK:_POST_COVID:_THE_RETURN_OF_COVID"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/movie/south-park-post-covid-the-return-of-covid",
+      "legal_access_note": "Provider listings change; no footage reproduction licence."
+    },
+    {
+      "id": "STICK",
+      "title": "South Park: The Stick of Truth",
+      "media_type": "video game",
+      "season": null,
+      "episode_number": null,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": null,
+      "numbering_note": "2014 game; video-game continuity is separate.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/South_Park:_The_Stick_of_Truth"
+      ],
+      "legal_access_url": "https://www.ubisoft.com/en-gb/games/south-park-the-stick-of-truth",
+      "legal_access_note": "Official game product page; owning access is not a blanket capture/republication licence."
+    },
+    {
+      "id": "FRACT",
+      "title": "South Park: The Fractured but Whole",
+      "media_type": "video game",
+      "season": null,
+      "episode_number": null,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": null,
+      "numbering_note": "2017 game; video-game continuity is separate.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php/South_Park:_The_Fractured_but_Whole"
+      ],
+      "legal_access_url": "https://www.ubisoft.com/en-gb/games/south-park-the-fractured-but-whole",
+      "legal_access_note": "Official product listing, regional availability varies; not a licence for TV or third-party music."
+    },
+    {
+      "id": "SNOW",
+      "title": "South Park: Snow Day!",
+      "media_type": "video game",
+      "season": null,
+      "episode_number": null,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": null,
+      "numbering_note": "2024 game; video-game continuity is separate.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/odj620/south-park-snow-day-launch-today"
+      ],
+      "legal_access_url": "https://store.steampowered.com/app/1214650/SOUTH_PARK_SNOW_DAY/",
+      "legal_access_note": "Steam product listing for the THQ Nordic game; retrieval encountered an age gate. Account, regional availability and terms vary; purchasing is not permission to republish gameplay."
+    },
+    {
+      "id": "E201",
+      "title": "201",
+      "media_type": "television episode",
+      "season": 14,
+      "episode_number": 6,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1406",
+      "numbering_note": "Distribution restricted; listed unavailable on official player.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/201"
+      ],
+      "legal_access_url": "https://southpark.cc.com/episodes/wrosbx/south-america-201-season-14-ep-6",
+      "legal_access_note": "Restricted; page says unavailable on retrieval. Do not seek unauthorized copies. Link is a legal locator, not a licence; access can vary by location and date."
+    },
+    {
+      "id": "EBFF",
+      "title": "Best Friends Forever",
+      "media_type": "television episode",
+      "season": 9,
+      "episode_number": 4,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0904",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/wiki/Best_Friends_Forever"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EWAR",
+      "title": "Make Love, Not Warcraft",
+      "media_type": "television episode",
+      "season": 10,
+      "episode_number": 8,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1008",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/blog/2015/04/21/fan-question-is-it-true-blizzard-entertainment-helped-with-the-warcraft-episode"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EAWESOM",
+      "title": "AWESOM-O",
+      "media_type": "television episode",
+      "season": 8,
+      "episode_number": 5,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0802",
+      "numbering_note": "Air/player E05; official wiki/production 0802.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/news/un2onf/behind-the-scenes-of-awesom-o",
+        "https://southpark.cc.com/wiki/AWESOM-O"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "ESTAR",
+      "title": "Starvin' Marvin",
+      "media_type": "television episode",
+      "season": 1,
+      "episode_number": 8,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0109",
+      "numbering_note": "Paramount/CC E08; official wiki/production 0109 E09.",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Starvin%27_Marvin_%28episode%29"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EGLUTEN",
+      "title": "Gluten Free Ebola",
+      "media_type": "television episode",
+      "season": 18,
+      "episode_number": 2,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "1802",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php/The_Cissy"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    },
+    {
+      "id": "EBLOODY",
+      "title": "Bloody Mary",
+      "media_type": "television episode",
+      "season": 9,
+      "episode_number": 14,
+      "numbering_system": "U.S. air order where known; player order can differ. Null for unresolved/non-episodic.",
+      "production_code": "0914",
+      "numbering_note": "",
+      "metadata_source_urls": [
+        "https://southpark.cc.com/wiki/List_of_Episodes",
+        "https://southpark.cc.com/w/index.php?title=Goth_Kids_3%3A_Dawn_of_the_Posers"
+      ],
+      "legal_access_url": "https://www.justwatch.com/uk/tv-series/south-park",
+      "legal_access_note": "Provider listings change; no clip reproduction licence and no guarantee particular episodes are available."
+    }
+  ]
+}

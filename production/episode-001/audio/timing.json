@@ -1,0 +1,1185 @@
+{
+  "sample_rate": 24000,
+  "duration_samples": 14293320,
+  "duration_seconds": 595.555,
+  "narration_voice": "Kokoro bf_emma",
+  "synthesis_speed": 0.9,
+  "model_sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478",
+  "beats_sha256": "a08408fda5105a5f0959f0bad58f946799b72b9d7ff7b2abe99f4e53b9ac48fc",
+  "raw_wav_sha256": "d89f3d892fd8ccd2f84d86b1b6fc5af8e45c944276980b318e0f40316a2f292e",
+  "note": "Cue times derive from concatenated audio samples; gaps are intentional editorial pauses. Phrase-level, not word-level alignment.",
+  "sections": [
+    {
+      "id": "hook",
+      "start_sample": 0,
+      "card_samples": [
+        0,
+        72480,
+        153960
+      ],
+      "end_sample": 417120
+    },
+    {
+      "id": "01",
+      "start_sample": 417120,
+      "card_samples": [
+        417120,
+        686880,
+        878040
+      ],
+      "end_sample": 1268280
+    },
+    {
+      "id": "02",
+      "start_sample": 1268280,
+      "card_samples": [
+        1268280,
+        1522440,
+        1785600
+      ],
+      "end_sample": 2130840
+    },
+    {
+      "id": "03",
+      "start_sample": 2130840,
+      "card_samples": [
+        2130840,
+        2424000,
+        2785440
+      ],
+      "end_sample": 3064680
+    },
+    {
+      "id": "04",
+      "start_sample": 3064680,
+      "card_samples": [
+        3064680,
+        3296640,
+        3602280
+      ],
+      "end_sample": 3968520
+    },
+    {
+      "id": "05",
+      "start_sample": 3968520,
+      "card_samples": [
+        3968520,
+        4224480,
+        4415640
+      ],
+      "end_sample": 4707480
+    },
+    {
+      "id": "06",
+      "start_sample": 4707480,
+      "card_samples": [
+        4707480,
+        4883040,
+        5258280
+      ],
+      "end_sample": 5609520
+    },
+    {
+      "id": "07",
+      "start_sample": 5609520,
+      "card_samples": [
+        5609520,
+        5872080,
+        6095640
+      ],
+      "end_sample": 6409080
+    },
+    {
+      "id": "08",
+      "start_sample": 6409080,
+      "card_samples": [
+        6409080,
+        6608040,
+        6949680
+      ],
+      "end_sample": 7321920
+    },
+    {
+      "id": "09",
+      "start_sample": 7321920,
+      "card_samples": [
+        7321920,
+        7513680,
+        7843920
+      ],
+      "end_sample": 8172360
+    },
+    {
+      "id": "10",
+      "start_sample": 8172360,
+      "card_samples": [
+        8172360,
+        8429520,
+        8804760
+      ],
+      "end_sample": 9079200
+    },
+    {
+      "id": "11",
+      "start_sample": 9079200,
+      "card_samples": [
+        9079200,
+        9350760,
+        9650400
+      ],
+      "end_sample": 9945240
+    },
+    {
+      "id": "12",
+      "start_sample": 9945240,
+      "card_samples": [
+        9945240,
+        10114800,
+        10497840
+      ],
+      "end_sample": 10852680
+    },
+    {
+      "id": "13",
+      "start_sample": 10852680,
+      "card_samples": [
+        10852680,
+        11099040,
+        11443080
+      ],
+      "end_sample": 11810520
+    },
+    {
+      "id": "14",
+      "start_sample": 11810520,
+      "card_samples": [
+        11810520,
+        12091080,
+        12476520
+      ],
+      "end_sample": 12785760
+    },
+    {
+      "id": "15",
+      "start_sample": 12785760,
+      "card_samples": [
+        12785760,
+        13147200,
+        13518240
+      ],
+      "end_sample": 13861080
+    },
+    {
+      "id": "outro",
+      "start_sample": 13861080,
+      "card_samples": [
+        13861080,
+        13964760,
+        14024040
+      ],
+      "end_sample": 14293320
+    }
+  ],
+  "cues": [
+    {
+      "index": 0,
+      "section": "hook",
+      "text": "A hidden alien in a laboratory.",
+      "start_sample": 0,
+      "end_sample": 70800,
+      "wav_sha256": "c23916ba5860c3bc3ca1916e26518efca1e45649c2edce51d89c69fb6205edb8"
+    },
+    {
+      "index": 1,
+      "section": "hook",
+      "text": "A death that refuses to stay permanent.",
+      "start_sample": 72480,
+      "end_sample": 152280,
+      "wav_sha256": "8378db8072c15a6eceb956a5b5f8d1bbc8fc8aa9656065b398c71958536a94bd"
+    },
+    {
+      "index": 2,
+      "section": "hook",
+      "text": "A family secret that makes one infamous dinner even darker.",
+      "start_sample": 153960,
+      "end_sample": 265560,
+      "wav_sha256": "b7f21162db4fed8276260b565f29e9dd4aa77445bfa628d131af38719b1848db"
+    },
+    {
+      "index": 3,
+      "section": "hook",
+      "text": "But some South Park secrets aren't quite what the internet says. Let's investigate.",
+      "start_sample": 267240,
+      "end_sample": 407040,
+      "wav_sha256": "ddcf27e213f2ebb57bdbe6302c2f441dc952b7c7b1222df380082e4a6db59426"
+    },
+    {
+      "index": 4,
+      "section": "01",
+      "text": "Start with the episode Towelie, and a detail almost swallowed by the chaos.",
+      "start_sample": 417120,
+      "end_sample": 545520,
+      "wav_sha256": "a590f1135c03575fae52007c07bb2babc16cd7f58475c29c5fcf66c83311999d"
+    },
+    {
+      "index": 5,
+      "section": "01",
+      "text": "The official episode guide says an alien is hidden on one of the test tube towels",
+      "start_sample": 547200,
+      "end_sample": 685200,
+      "wav_sha256": "f3f1fd435dd7489adaad6fa7cc47d0de4afd0905a4e27aa816efc4addefaec45"
+    },
+    {
+      "index": 6,
+      "section": "01",
+      "text": "behind the commander.",
+      "start_sample": 686880,
+      "end_sample": 739680,
+      "wav_sha256": "185bb8c03a79e7d2105386cb6373a8fec15d3e5673bb235aff668fcfb38f78e0"
+    },
+    {
+      "index": 7,
+      "section": "01",
+      "text": "That's not the alien character driving the plot. It's a small background design,",
+      "start_sample": 741360,
+      "end_sample": 876360,
+      "wav_sha256": "279f2a94eea21d10355ecf48983efc4b429a94fe3a450758750089ecbc0e7231"
+    },
+    {
+      "index": 8,
+      "section": "01",
+      "text": "easy to miss while the scene demands your attention elsewhere.",
+      "start_sample": 878040,
+      "end_sample": 979440,
+      "wav_sha256": "526eab53cc1f8704d831fc92e8242a6ce417794c484796e22351a839faa5c6eb"
+    },
+    {
+      "index": 9,
+      "section": "01",
+      "text": "We've checked the studio's description, not a playable copy of the episode.",
+      "start_sample": 981120,
+      "end_sample": 1108920,
+      "wav_sha256": "38c87eb3f5a3ea6b274d3b4ad467032be20ebb3f7d56d1d28934aa222dcca3f4"
+    },
+    {
+      "index": 10,
+      "section": "01",
+      "text": "So our diagram is an illustration, not a freeze frame or proof of the exact pixels.",
+      "start_sample": 1110600,
+      "end_sample": 1258200,
+      "wav_sha256": "d781a101c1000ec7abca259df97239bca2a3066b9d25866992d1454fce032fed"
+    },
+    {
+      "index": 11,
+      "section": "02",
+      "text": "In Cow Days, the studio points to another Visitor, this time driving a limousine.",
+      "start_sample": 1268280,
+      "end_sample": 1410480,
+      "wav_sha256": "aee34bdfb85ba47f26e42a0b550dce262ad1ad67ba939e4a5b6b0d111ac5d106"
+    },
+    {
+      "index": 12,
+      "section": "02",
+      "text": "It's the sort of joke that doesn't stop the story to announce itself.",
+      "start_sample": 1412160,
+      "end_sample": 1520760,
+      "wav_sha256": "b6cde331cd68242a7d77904d204dfa51db42f2a62ca74ed5f9d3c0c1afb31f15"
+    },
+    {
+      "index": 13,
+      "section": "02",
+      "text": "The clue is in the frame: you have to look past whoever is talking.",
+      "start_sample": 1522440,
+      "end_sample": 1637040,
+      "wav_sha256": "912c7388a90a8a71de9d2f8efab1aec3002739ca1610886111943f24ad911947"
+    },
+    {
+      "index": 14,
+      "section": "02",
+      "text": "South Park Studios published a still with its answer. It also mentions a Visitor",
+      "start_sample": 1638720,
+      "end_sample": 1783920,
+      "wav_sha256": "df798f8cf71f3c73fc999bc2e78b0ca4e2a639832d90d4a343bfcfd438cbe78f"
+    },
+    {
+      "index": 15,
+      "section": "02",
+      "text": "among the pageant crowd in Dead Celebrities.",
+      "start_sample": 1785600,
+      "end_sample": 1872000,
+      "wav_sha256": "731ae99a98cf15415c980dba45be2130bf669c155c1a698d3da5dec4e83e3958"
+    },
+    {
+      "index": 16,
+      "section": "02",
+      "text": "The still supports the description, but it isn't permission to reuse the image.",
+      "start_sample": 1873680,
+      "end_sample": 2002080,
+      "wav_sha256": "5d3f6196fb0a52fd55c0d162f7d6545e1e6dc12b0915397d9091927ca6c4758c"
+    },
+    {
+      "index": 17,
+      "section": "02",
+      "text": "And an episode or clip page is not the same thing as watching the scene.",
+      "start_sample": 2003760,
+      "end_sample": 2120760,
+      "wav_sha256": "eaf0395b1f5a457cac1665eb5fef99138731ce855954b61cef3a57043d93f7c0"
+    },
+    {
+      "index": 18,
+      "section": "03",
+      "text": "Here's the twist: the studio says there isn't a hidden alien in every episode.",
+      "start_sample": 2130840,
+      "end_sample": 2266440,
+      "wav_sha256": "d0e646004df88a46b2d1146e56c4652beb01f0a2a1171561514036cdcc7faabf"
+    },
+    {
+      "index": 19,
+      "section": "03",
+      "text": "In 2008, it deliberately hid one in each of the first seven episodes of season",
+      "start_sample": 2268120,
+      "end_sample": 2422320,
+      "wav_sha256": "3921ec288be2b9b22e8fa497b783341c14624fa33ff6f89d9a81c51be31ed149"
+    },
+    {
+      "index": 20,
+      "section": "03",
+      "text": "twelve for a competition.",
+      "start_sample": 2424000,
+      "end_sample": 2485800,
+      "wav_sha256": "dae5d059aa2c0affd00af0b6d89b21ae46b6014930d5037ce81572aeb0b524ba"
+    },
+    {
+      "index": 21,
+      "section": "03",
+      "text": "A separate 2009 promotion told viewers to search the Wednesday television broadcast.",
+      "start_sample": 2487480,
+      "end_sample": 2645280,
+      "wav_sha256": "83fc1a7c6889916e6ac52f2d67404e9c83854683bbb2122d78792d40b655eaf3"
+    },
+    {
+      "index": 22,
+      "section": "03",
+      "text": "During that entry period, the website version didn't include that contest alien.",
+      "start_sample": 2646960,
+      "end_sample": 2783760,
+      "wav_sha256": "8b54913ee60a34e52fab85f65171db56d009b48c056ae7eaf62a7ed9cb95daf3"
+    },
+    {
+      "index": 23,
+      "section": "03",
+      "text": "That warning describes a particular promotion,",
+      "start_sample": 2785440,
+      "end_sample": 2870640,
+      "wav_sha256": "aa49730bb000681ae0214c832843076483af3eb81232e5e858933951d7b3f149"
+    },
+    {
+      "index": 24,
+      "section": "03",
+      "text": "not every current stream or disc. The real secret is that the rules changed",
+      "start_sample": 2872320,
+      "end_sample": 3007920,
+      "wav_sha256": "cabdf58f3e346ba7ab997dbe594b705334683078ba075e7bd673e5fa7c130ca3"
+    },
+    {
+      "index": 25,
+      "section": "03",
+      "text": "with the release.",
+      "start_sample": 3009600,
+      "end_sample": 3054600,
+      "wav_sha256": "1f30204fbe22d8af060cf2689833e7e78c985ffd6b5feb7eaf794b0a5b9a18e6"
+    },
+    {
+      "index": 26,
+      "section": "04",
+      "text": "The same Towelie episode hides another detail, but not in the picture.",
+      "start_sample": 3064680,
+      "end_sample": 3191280,
+      "wav_sha256": "4b5b578ffdc7bca21546b0301967c32e002297008a614921e0e3c7276c51d14a"
+    },
+    {
+      "index": 27,
+      "section": "04",
+      "text": "The more advanced evil towel has no name in the episode,",
+      "start_sample": 3192960,
+      "end_sample": 3294960,
+      "wav_sha256": "05855df8fe9624bc5d8d92cf0e9337abd898570a8f78ca19ef422c576b54f90a"
+    },
+    {
+      "index": 28,
+      "section": "04",
+      "text": "according to the studio's production notes. In the script and among the crew,",
+      "start_sample": 3296640,
+      "end_sample": 3424440,
+      "wav_sha256": "a58ca366b07150bcde041666641d928fe827aed58dd000683b3599463c10234f"
+    },
+    {
+      "index": 29,
+      "section": "04",
+      "text": "though, he was called Gary.",
+      "start_sample": 3426120,
+      "end_sample": 3484320,
+      "wav_sha256": "29c8d55a044028dd4b754dbfdae5ba4b9c94663607901db1910afcd6502ceda1"
+    },
+    {
+      "index": 30,
+      "section": "04",
+      "text": "It's a tiny piece of production trivia, and a useful distinction:",
+      "start_sample": 3486000,
+      "end_sample": 3600600,
+      "wav_sha256": "0edf718ee73d30cd42b02cff7287a78562964b8a2316b90f6b1f70f33a2450a9"
+    },
+    {
+      "index": 31,
+      "section": "04",
+      "text": "an internal name isn't automatically something the characters say on screen.",
+      "start_sample": 3602280,
+      "end_sample": 3725880,
+      "wav_sha256": "11117af182aa6cbde6d7e841c8d28d0c25bb911d89551b065554c266aa136839"
+    },
+    {
+      "index": 32,
+      "section": "04",
+      "text": "The guide also describes Towelie as a joke about making a deliberately ridiculous",
+      "start_sample": 3727560,
+      "end_sample": 3868560,
+      "wav_sha256": "cba2689101cd736aac04f29257691a7eed3812970a9975e731b9189292474e1a"
+    },
+    {
+      "index": 33,
+      "section": "04",
+      "text": "character and immediately selling merchandise.",
+      "start_sample": 3870240,
+      "end_sample": 3958440,
+      "wav_sha256": "dee54d18b12521973a4ada232b3ba9c148b2a8c04eece52c65f036c6fc860840"
+    },
+    {
+      "index": 34,
+      "section": "05",
+      "text": "In Spookyfish, Cartman meets a much nicer double from a parallel world.",
+      "start_sample": 3968520,
+      "end_sample": 4091520,
+      "wav_sha256": "dfff01829e4873e8c4a36fc28807e80765b40102f4a535c200023573ea3a12ca"
+    },
+    {
+      "index": 35,
+      "section": "05",
+      "text": "When the two share the screen, the studio guide says there's a deliberately visible",
+      "start_sample": 4093200,
+      "end_sample": 4222800,
+      "wav_sha256": "0d234e7a8e8e1c75201366547c84efae332c256738d49c4d0e643f3688cd37b9"
+    },
+    {
+      "index": 36,
+      "section": "05",
+      "text": "seam down the middle.",
+      "start_sample": 4224480,
+      "end_sample": 4274880,
+      "wav_sha256": "fc1cffcd04250a9230d3c469c5e8dcc9b8990c4ac9a465beadee2af3c53f24b5"
+    },
+    {
+      "index": 37,
+      "section": "05",
+      "text": "It's a salute to old film tricks, where the same actor appeared twice by combining",
+      "start_sample": 4276560,
+      "end_sample": 4413960,
+      "wav_sha256": "64f87d226157c61ae6de5b8fbff478534ed0347f9137754e0e2125b48c405de8"
+    },
+    {
+      "index": 38,
+      "section": "05",
+      "text": "two halves of a shot.",
+      "start_sample": 4415640,
+      "end_sample": 4472640,
+      "wav_sha256": "e6569a8fd572b09dd215abf068d979829793f67edaf25444c2593725affb15dc"
+    },
+    {
+      "index": 39,
+      "section": "05",
+      "text": "That makes the apparent mistake part of the joke:",
+      "start_sample": 4474320,
+      "end_sample": 4559520,
+      "wav_sha256": "46d63c2cdbc9091197911716f718bff1a70b9e379f925e5d473628b695019905"
+    },
+    {
+      "index": 40,
+      "section": "05",
+      "text": "a digital cartoon pretending to have the limitations of a much older production.",
+      "start_sample": 4561200,
+      "end_sample": 4697400,
+      "wav_sha256": "2429f5df99bf2460c5f877e8e8afc02e247ec79fab580a98b0fd1a5b86b0f0ca"
+    },
+    {
+      "index": 41,
+      "section": "06",
+      "text": "The construction paper look is real, but the production method",
+      "start_sample": 4707480,
+      "end_sample": 4813680,
+      "wav_sha256": "868ce09c2fc7f0786b5f95aa1757a96efe2dd7d037da30e6fa4f00d5e8196f6d"
+    },
+    {
+      "index": 42,
+      "section": "06",
+      "text": "changed almost immediately.",
+      "start_sample": 4815360,
+      "end_sample": 4881360,
+      "wav_sha256": "2a74ab0ab98df22a4fa5c21d41afa8110fa3c2994ac319f855d4e1c4c417b1d1"
+    },
+    {
+      "index": 43,
+      "section": "06",
+      "text": "South Park Studios says actual construction paper was used for the pilot,",
+      "start_sample": 4883040,
+      "end_sample": 5012040,
+      "wav_sha256": "65e364ba3e866bdf9d5c9014398f192582b8373c6c6861763aa1ab3bf5595916"
+    },
+    {
+      "index": 44,
+      "section": "06",
+      "text": "Cartman Gets an Anal Probe. After that, the show moved to computers.",
+      "start_sample": 5013720,
+      "end_sample": 5140920,
+      "wav_sha256": "f541b30c5faaaa8eaca8e6ca91117664c4bde49ef9774528cccf3aef40b8605f"
+    },
+    {
+      "index": 45,
+      "section": "06",
+      "text": "The paper textures from the pilot were scanned for the digital workflow.",
+      "start_sample": 5142600,
+      "end_sample": 5256600,
+      "wav_sha256": "9b6802c312fb5c268f3840451ccad6e054f6a904d895579efa3d931c3a784fb4"
+    },
+    {
+      "index": 46,
+      "section": "06",
+      "text": "In its 2013 answer, the studio said those same textures were still in use.",
+      "start_sample": 5258280,
+      "end_sample": 5397480,
+      "wav_sha256": "e7e9bc17155d4295a63b14d0704d188b68254b2e0dfb69cb956a1319d2453788"
+    },
+    {
+      "index": 47,
+      "section": "06",
+      "text": "So a modern frame can carry the texture of an old craft without being animated",
+      "start_sample": 5399160,
+      "end_sample": 5534160,
+      "wav_sha256": "a93e3db258704857990e00b33a3ee0f6b63762c6089cbf6526e1db7e58657f8f"
+    },
+    {
+      "index": 48,
+      "section": "06",
+      "text": "from fresh paper cutouts.",
+      "start_sample": 5535840,
+      "end_sample": 5599440,
+      "wav_sha256": "dbd9a0ac9ff5346841d34ce0f886905441559ad989714d26f37392967dd6b480"
+    },
+    {
+      "index": 49,
+      "section": "07",
+      "text": "One early scene has an even more direct connection to that pilot.",
+      "start_sample": 5609520,
+      "end_sample": 5721120,
+      "wav_sha256": "9688f0f446dd2f06b6e671ae10769ab80fde196cbc1a5b3f4202c7dc601e0c4c"
+    },
+    {
+      "index": 50,
+      "section": "07",
+      "text": "The studio's historical guide says a cafeteria scene with the boys and Pip was made",
+      "start_sample": 5722800,
+      "end_sample": 5870400,
+      "wav_sha256": "b9788bd472b660996dac61ec06463a0c5e7912d1242f60646a5459c929a777b4"
+    },
+    {
+      "index": 51,
+      "section": "07",
+      "text": "for the first episode, then cut for time.",
+      "start_sample": 5872080,
+      "end_sample": 5950080,
+      "wav_sha256": "d0e86a427d99817df4caa182debe67bbee55ac34fbcfe6790f94dc6980fb12db"
+    },
+    {
+      "index": 52,
+      "section": "07",
+      "text": "It later appeared in An Elephant Makes Love to a Pig. The guide even points viewers",
+      "start_sample": 5951760,
+      "end_sample": 6093960,
+      "wav_sha256": "05047b0e5f60c614e14d78844b5a6e3c32978a42d394434f4eec0d94e2ad8fc3"
+    },
+    {
+      "index": 53,
+      "section": "07",
+      "text": "toward its rougher animation.",
+      "start_sample": 6095640,
+      "end_sample": 6164040,
+      "wav_sha256": "ec78e67a4178b8edda784869d69c433c6c09af1ea3442938f0dac2ae577a4705"
+    },
+    {
+      "index": 54,
+      "section": "07",
+      "text": "That's not a claim that the entire later episode was made of leftovers.",
+      "start_sample": 6165720,
+      "end_sample": 6288120,
+      "wav_sha256": "f76992d193d13b1062802dfc0f65ac9f94411d92708066a40cad10b9e7b37e46"
+    },
+    {
+      "index": 55,
+      "section": "07",
+      "text": "It's one specific scene with an unusually long journey to air.",
+      "start_sample": 6289800,
+      "end_sample": 6399000,
+      "wav_sha256": "e4d9fd42395e9d25b8123b8647e0c6cf17e6cd2edad7274c4a35c132ea1787ff"
+    },
+    {
+      "index": 56,
+      "section": "08",
+      "text": "That same episode introduces Stan's sister Shelley,",
+      "start_sample": 6409080,
+      "end_sample": 6504480,
+      "wav_sha256": "c15cad6b86285aac5815028893c56371e9277a4ecf63b34fcfbd7db0b83672d1"
+    },
+    {
+      "index": 57,
+      "section": "08",
+      "text": "and the production notes describe a gag that didn't survive.",
+      "start_sample": 6506160,
+      "end_sample": 6606360,
+      "wav_sha256": "b9be21eed22068dc628517f4e858d5479252addc0ee4293aa9de9fc4e43baac2"
+    },
+    {
+      "index": 58,
+      "section": "08",
+      "text": "According to the guide, the original plan had Shelley douse Stan in an accelerant",
+      "start_sample": 6608040,
+      "end_sample": 6741240,
+      "wav_sha256": "6da9ae811061bef196ce1c21120b250dc3bcf14822796176e6ab34691c0402d8"
+    },
+    {
+      "index": 59,
+      "section": "08",
+      "text": "and set him on fire. The network objected over concerns about imitation,",
+      "start_sample": 6742920,
+      "end_sample": 6878520,
+      "wav_sha256": "7449a848b9e7e5d7998d051286aae148a9a9429d26fee8b8ad272299bf3d8c88"
+    },
+    {
+      "index": 60,
+      "section": "08",
+      "text": "so the fire scene was removed.",
+      "start_sample": 6880200,
+      "end_sample": 6948000,
+      "wav_sha256": "e3a07231a961279aa2776b7e319bc93f485a57416d8b5bd3cd882f5322a1f407"
+    },
+    {
+      "index": 61,
+      "section": "08",
+      "text": "The guide says a remaining puddle is a trace of that discarded idea.",
+      "start_sample": 6949680,
+      "end_sample": 7072680,
+      "wav_sha256": "9240618c5e244b189e201a77ff69156da890d6d569c9ca0caed439485d7068c6"
+    },
+    {
+      "index": 62,
+      "section": "08",
+      "text": "We haven't inspected the released scene, so treat that last detail as the studio's",
+      "start_sample": 7074360,
+      "end_sample": 7217760,
+      "wav_sha256": "2fb94f85872fce6b688e34052bd1730c98f7e4b9b2fcd20542de14d3653c2829"
+    },
+    {
+      "index": 63,
+      "section": "08",
+      "text": "account rather than our own frame-by-frame finding.",
+      "start_sample": 7219440,
+      "end_sample": 7311840,
+      "wav_sha256": "d7dd3631d7c17faab215a6e3ae4663f5fdd9720fb5a1047ba9900807c6182400"
+    },
+    {
+      "index": 64,
+      "section": "09",
+      "text": "Cartman's cat tends to get the attention, but his pet pig has a longer trail",
+      "start_sample": 7321920,
+      "end_sample": 7455720,
+      "wav_sha256": "1b78c564021c1685ee3477ec373bf4bebaf3c8ee600fb01d4f94cee88278724c"
+    },
+    {
+      "index": 65,
+      "section": "09",
+      "text": "than you might expect.",
+      "start_sample": 7457400,
+      "end_sample": 7512000,
+      "wav_sha256": "5dd002546c91351f52e23101b2be5b6b94ee0c2261fce50ebf04354d0246eb2d"
+    },
+    {
+      "index": 66,
+      "section": "09",
+      "text": "The official character guide identifies Fluffy as female and lists her debut",
+      "start_sample": 7513680,
+      "end_sample": 7647480,
+      "wav_sha256": "288a7e5a41be9b84803b1de850c5c3a08fd6f4f4a8270b2e8a34fd51055da8e8"
+    },
+    {
+      "index": 67,
+      "section": "09",
+      "text": "in An Elephant Makes Love to a Pig. It also lists Cherokee Hair Tampons",
+      "start_sample": 7649160,
+      "end_sample": 7779360,
+      "wav_sha256": "fb287c0ce72a3b4d254c406e3cffab0efb743ffceaf660a7423cb684bc4326f0"
+    },
+    {
+      "index": 68,
+      "section": "09",
+      "text": "as a later appearance.",
+      "start_sample": 7781040,
+      "end_sample": 7842240,
+      "wav_sha256": "6de76a35564abfd84408a7eaf9ae7d844ab0de95cf4ccc98625e1b8961e1e30f"
+    },
+    {
+      "index": 69,
+      "section": "09",
+      "text": "That gives us a documented return, not a verified shot. Fan transcripts suggest",
+      "start_sample": 7843920,
+      "end_sample": 7992120,
+      "wav_sha256": "5ff56357399a99cb7b9f7edfd321c911b729472316c3d281c635fee9aaf69cef"
+    },
+    {
+      "index": 70,
+      "section": "09",
+      "text": "a more precise location, but without playback we won't pretend",
+      "start_sample": 7993800,
+      "end_sample": 8108400,
+      "wav_sha256": "ff7471811164cb27efd20c93c47efaa6efa429fcb9bdec7d4711915f7054717e"
+    },
+    {
+      "index": 71,
+      "section": "09",
+      "text": "we've found the frame.",
+      "start_sample": 8110080,
+      "end_sample": 8162280,
+      "wav_sha256": "0bc96eaa01e21ed38f32e06c831cfe101745137fb383f3058b6a353fc1e69c33"
+    },
+    {
+      "index": 72,
+      "section": "10",
+      "text": "Craig's habit of giving people the middle finger isn't just a Craig thing.",
+      "start_sample": 8172360,
+      "end_sample": 8289960,
+      "wav_sha256": "68315c08eabd4fe51c53fe8d7075146fe53fc617078d7658af1116acc9109243"
+    },
+    {
+      "index": 73,
+      "section": "10",
+      "text": "The studio guide for Tweek versus Craig says his parents and little sister make",
+      "start_sample": 8291640,
+      "end_sample": 8427840,
+      "wav_sha256": "36ca0b1b5acb4b1d82b9fd75bf439bc30b1b20383c5eb7175f9829efd3b4fef4"
+    },
+    {
+      "index": 74,
+      "section": "10",
+      "text": "their first appearance there, and the whole family shares the gesture.",
+      "start_sample": 8429520,
+      "end_sample": 8541120,
+      "wav_sha256": "f5f41eef9d24c90505d08464f113a23d4445412a676528b8380e8a5f8a54366e"
+    },
+    {
+      "index": 75,
+      "section": "10",
+      "text": "It's a blink-and-you-miss-it way to tell a family story without stopping",
+      "start_sample": 8542800,
+      "end_sample": 8654400,
+      "wav_sha256": "0e3f3b2ce509c0cb5a04f0f4dace9db3176d82482ea0edfea0e3a39e7d7e98e5"
+    },
+    {
+      "index": 76,
+      "section": "10",
+      "text": "for a sentimental explanation. Craig's normal behaviour suddenly looks a lot more",
+      "start_sample": 8656080,
+      "end_sample": 8803080,
+      "wav_sha256": "aa41cf67db1fab9edf86e3f6e54764f23ff5e2a6f1088318e81e2e771a1db3bd"
+    },
+    {
+      "index": 77,
+      "section": "10",
+      "text": "like a household tradition.",
+      "start_sample": 8804760,
+      "end_sample": 8867760,
+      "wav_sha256": "01711fbb2c0761f00969bfe025ec180d3f0340fc3a24309ab5e2a0ac5488b0ee"
+    },
+    {
+      "index": 78,
+      "section": "10",
+      "text": "The guide uses production number zero three zero four;",
+      "start_sample": 8869440,
+      "end_sample": 8971440,
+      "wav_sha256": "55569012b9f321e31dcf80fec78d953659ca0df963bc86cfc8b2a2391318c976"
+    },
+    {
+      "index": 79,
+      "section": "10",
+      "text": "some streaming catalogues order the episode differently.",
+      "start_sample": 8973120,
+      "end_sample": 9069120,
+      "wav_sha256": "8110a59c9ebc1b317fab47dee719bb3a50d9fa788270c3d9cfa633f884f0691d"
+    },
+    {
+      "index": 80,
+      "section": "11",
+      "text": "That 1999 story has an unexpected sequel in the show's history.",
+      "start_sample": 9079200,
+      "end_sample": 9211200,
+      "wav_sha256": "083970396e1f9fa52f192c63d59f32f754e975f713df4e1fc46e2241d10653f9"
+    },
+    {
+      "index": 81,
+      "section": "11",
+      "text": "Tweek and Craig are pushed into a fight by the other boys. Sixteen years later,",
+      "start_sample": 9212880,
+      "end_sample": 9349080,
+      "wav_sha256": "a2587d3edf8ebe2b1616df3d802cfde33a00ed60d18550f291fae265644fc3bd"
+    },
+    {
+      "index": 82,
+      "section": "11",
+      "text": "Tweek x Craig turns a rumoured relationship and fan art",
+      "start_sample": 9350760,
+      "end_sample": 9458760,
+      "wav_sha256": "33a192f6557d019f80feb0125a47c74a2702388a592f786bc08021fcfea18944"
+    },
+    {
+      "index": 83,
+      "section": "11",
+      "text": "into the centre of a new episode.",
+      "start_sample": 9460440,
+      "end_sample": 9536640,
+      "wav_sha256": "1d7b2d11afeaecc2de5225e37af9e8948b7344c37505812ee26c7bdd94fbd990"
+    },
+    {
+      "index": 84,
+      "section": "11",
+      "text": "According to the studio guide, they initially stage a breakup,",
+      "start_sample": 9538320,
+      "end_sample": 9648720,
+      "wav_sha256": "929bf72c92818e8e7287db6e61fee9cdeed5734cb70e7035a3685e17d62826e3"
+    },
+    {
+      "index": 85,
+      "section": "11",
+      "text": "then reconcile and hold hands.",
+      "start_sample": 9650400,
+      "end_sample": 9725400,
+      "wav_sha256": "cabe7a71530a9ce9399981fe7931842fc18868ab2523fc5cca6a1fbe75fb9bb3"
+    },
+    {
+      "index": 86,
+      "section": "11",
+      "text": "It's a dramatic change in their story, not evidence they were secretly a couple",
+      "start_sample": 9727080,
+      "end_sample": 9859080,
+      "wav_sha256": "c43a93bff4af2d6a5e587b922442d2f7a83e86b4b43c564d9b9171416e296c4e"
+    },
+    {
+      "index": 87,
+      "section": "11",
+      "text": "throughout every intervening episode.",
+      "start_sample": 9860760,
+      "end_sample": 9935160,
+      "wav_sha256": "fd238c6a79392487bb6d52731f39c57c41163727ae3493341f3a5368b68c2832"
+    },
+    {
+      "index": 88,
+      "section": "12",
+      "text": "In The Big Fix, Stan discovers that his classmate's name is Tolkien,",
+      "start_sample": 9945240,
+      "end_sample": 10061040,
+      "wav_sha256": "41736086cab6588aa8b34586d8ddf424eb8bcc57082969af232fc9d4226cb342"
+    },
+    {
+      "index": 89,
+      "section": "12",
+      "text": "after the author.",
+      "start_sample": 10062720,
+      "end_sample": 10113120,
+      "wav_sha256": "5ff213636968e03ca2e3af8dcc69e856aedc752b6dd99c7e8712735934b80984"
+    },
+    {
+      "index": 90,
+      "section": "12",
+      "text": "The episode treats the misunderstanding as if everyone else knew. But the show's own",
+      "start_sample": 10114800,
+      "end_sample": 10254600,
+      "wav_sha256": "d6bd5ee8d7807de5bdbe3120dd4fbd44bebb8a8e7e1af957052cc88ea4534383"
+    },
+    {
+      "index": 91,
+      "section": "12",
+      "text": "website gives away the real-world change.",
+      "start_sample": 10256280,
+      "end_sample": 10341480,
+      "wav_sha256": "5862b1f482cb8bc87c18cb8ebaa9e76ef06ef9acff133b0a5044410e35481756"
+    },
+    {
+      "index": 92,
+      "section": "12",
+      "text": "A comparison of archived wiki revisions shows the earlier character page using Token",
+      "start_sample": 10343160,
+      "end_sample": 10496160,
+      "wav_sha256": "2bb75aaf840bc89e3dcf014b393693665e137b775b44db5c37bca34f6dd2aff7"
+    },
+    {
+      "index": 93,
+      "section": "12",
+      "text": "and a later version changed to Tolkien.",
+      "start_sample": 10497840,
+      "end_sample": 10579440,
+      "wav_sha256": "674a64bb245fa5f70be6d39eda45e44cf8733b5753f9fa5e131b1b4c72adde3e"
+    },
+    {
+      "index": 94,
+      "section": "12",
+      "text": "That's evidence of a revision, not proof every old copy was always spelled the new",
+      "start_sample": 10581120,
+      "end_sample": 10716720,
+      "wav_sha256": "48231aa8244cd42e8f57d89ee1afe9d494f2f8dacc27ef1153b9b253e9fa885c"
+    },
+    {
+      "index": 95,
+      "section": "12",
+      "text": "way. The comedy works because the audience is being invited into the retcon.",
+      "start_sample": 10718400,
+      "end_sample": 10842600,
+      "wav_sha256": "7043e175d23effb8029c532b338565f7b21344a5cf3f5a2b89e1dd3378aadc2e"
+    },
+    {
+      "index": 96,
+      "section": "13",
+      "text": "Kenny's returns eventually became more than a running joke.",
+      "start_sample": 10852680,
+      "end_sample": 10958880,
+      "wav_sha256": "ecd30c7f298e748bd6f87e829949c9e83986b7bde8f95216860aac00a8f3bf86"
+    },
+    {
+      "index": 97,
+      "section": "13",
+      "text": "In Cartman Joins NAMBLA, his mother gives birth to another Kenny after he dies.",
+      "start_sample": 10960560,
+      "end_sample": 11097360,
+      "wav_sha256": "ba9e453cf4d348240c2aa92f81e1a8fcab16b4213cc0d031477e25b25495a62a"
+    },
+    {
+      "index": 98,
+      "section": "13",
+      "text": "A decade later, Mysterion Rises connects Kenny's superhero identity",
+      "start_sample": 11099040,
+      "end_sample": 11238240,
+      "wav_sha256": "b07b4efc4d3c8111f02ab5f70b4d8beeb7f99f50521c84dab8b7ab2d697dcae9"
+    },
+    {
+      "index": 99,
+      "section": "13",
+      "text": "to his inability to stay dead.",
+      "start_sample": 11239920,
+      "end_sample": 11309520,
+      "wav_sha256": "2d7205e527da60c31d1b4bb69bd19771ef2159682e7b01b820732be5cafa1d3a"
+    },
+    {
+      "index": 100,
+      "section": "13",
+      "text": "The guide describes Kenny's frustration that people don't remember his deaths.",
+      "start_sample": 11311200,
+      "end_sample": 11441400,
+      "wav_sha256": "bf4e77b7796642948fda625903d7fc8af4b99343c54bd3e8e5fab3727c2cf84d"
+    },
+    {
+      "index": 101,
+      "section": "13",
+      "text": "But don't turn that into an airtight rule for every episode.",
+      "start_sample": 11443080,
+      "end_sample": 11545080,
+      "wav_sha256": "7de7f3b1cb951840b51513ed273e3fb067ead77c9700f458e8b48bdbfaaa70b9"
+    },
+    {
+      "index": 102,
+      "section": "13",
+      "text": "In Cartmanland, for example, Cartman acknowledges that Kenny dies repeatedly.",
+      "start_sample": 11546760,
+      "end_sample": 11686560,
+      "wav_sha256": "8ba254965b1e4b7da4567128a5da194e5ce8a6cdbbcaa1a2dc03abc0775ccc42"
+    },
+    {
+      "index": 103,
+      "section": "13",
+      "text": "South Park changes its own rules when a different joke needs them.",
+      "start_sample": 11688240,
+      "end_sample": 11800440,
+      "wav_sha256": "ae8f19bdea100e7854792d6b35886151252e5d0ee8cf97411d6b2455100ec611"
+    },
+    {
+      "index": 104,
+      "section": "14",
+      "text": "One of Cartman's most notorious revenge schemes becomes even worse in hindsight.",
+      "start_sample": 11810520,
+      "end_sample": 11954520,
+      "wav_sha256": "ba180824e8642919baac83fb3275876d2c0d9893c549a6834131849f49b57d6a"
+    },
+    {
+      "index": 105,
+      "section": "14",
+      "text": "In Scott Tenorman Must Die, Cartman's plan leads Scott's parents to a farmer,",
+      "start_sample": 11956200,
+      "end_sample": 12089400,
+      "wav_sha256": "a66e3c7045fad2fcf6552b0dc10de6cb00b4fb3db4c84950f304ad89697d1e31"
+    },
+    {
+      "index": 106,
+      "section": "14",
+      "text": "who shoots them. Cartman then serves Scott chili made from their bodies.",
+      "start_sample": 12091080,
+      "end_sample": 12210480,
+      "wav_sha256": "a29ffcd0fe6951c37dab8b17f00dcee83cab6006e8b22860ac9fdc02f31d9269"
+    },
+    {
+      "index": 107,
+      "section": "14",
+      "text": "Nine years later, the episode 201 reveals that Scott's father, Jack Tenorman,",
+      "start_sample": 12212160,
+      "end_sample": 12369360,
+      "wav_sha256": "1d06674254a0767a5b84ad482498dc583054b70cccfbf4453631ca1727ec5fd3"
+    },
+    {
+      "index": 108,
+      "section": "14",
+      "text": "was also Cartman's father. Scott is his half-brother.",
+      "start_sample": 12371040,
+      "end_sample": 12474840,
+      "wav_sha256": "23a22bb95f40f173913f2627ed8a83af7522f99b7818233af9a0f74f2e40f8e6"
+    },
+    {
+      "index": 109,
+      "section": "14",
+      "text": "Cartman didn't personally pull the trigger,",
+      "start_sample": 12476520,
+      "end_sample": 12549720,
+      "wav_sha256": "2695867be2e71a7ada4813eb16655f886854f82d69965dfdfb5fbccf0e49d80d"
+    },
+    {
+      "index": 110,
+      "section": "14",
+      "text": "and the relationship was a later retcon. The studio itself connects the two stories",
+      "start_sample": 12551400,
+      "end_sample": 12697200,
+      "wav_sha256": "00fa11cfa28fba3a58dbc198d0b879f688bbd3f0459b6805f254e36d0fd2b4ff"
+    },
+    {
+      "index": 111,
+      "section": "14",
+      "text": "in its answer about Cartman's father.",
+      "start_sample": 12698880,
+      "end_sample": 12775680,
+      "wav_sha256": "83a8ea46e9a4e39b95c428d465cc5497ed645cef98c7e94acc91b77f4d1e854b"
+    },
+    {
+      "index": 112,
+      "section": "15",
+      "text": "The final secret isn't hidden inside an episode. It's hidden in the schedule",
+      "start_sample": 12785760,
+      "end_sample": 12918960,
+      "wav_sha256": "f15fb0dcb1f95c1d36146361e7d51995cf07943468be55eb0d0fd98370aaf274"
+    },
+    {
+      "index": 113,
+      "section": "15",
+      "text": "that makes an episode possible.",
+      "start_sample": 12920640,
+      "end_sample": 12987840,
+      "wav_sha256": "249e53917057e28ae73f11cc3c0fcd5c8b536b47cb9ae0bdf73f6d44e1b9bd3f"
+    },
+    {
+      "index": 114,
+      "section": "15",
+      "text": "The studio documented Super Fun Time going from production to broadcast in six days",
+      "start_sample": 12989520,
+      "end_sample": 13145520,
+      "wav_sha256": "ad8e9dad3536b6db4e1c71729f32ea2f3723fab87baf73451eeef83c6587faf1"
+    },
+    {
+      "index": 115,
+      "section": "15",
+      "text": "in 2008. That speed lets the series respond to current events,",
+      "start_sample": 13147200,
+      "end_sample": 13289400,
+      "wav_sha256": "6b237e569cf4abe26fadf3649f5fb923c1de1a33d0cdc8ffb330e7ca2067804c"
+    },
+    {
+      "index": 116,
+      "section": "15",
+      "text": "but it leaves very little room for disaster.",
+      "start_sample": 13291080,
+      "end_sample": 13372080,
+      "wav_sha256": "e6f96a10d87390d663e427cbbf2a79cb622800e7cc56251fd2dc16b94521f273"
+    },
+    {
+      "index": 117,
+      "section": "15",
+      "text": "In 2013, a power outage knocked the production computers offline for hours.",
+      "start_sample": 13373760,
+      "end_sample": 13516560,
+      "wav_sha256": "812ff3ad796e13b2b2e9e95ffefaaf3f36261c97198235929260b4e2cd0d6336"
+    },
+    {
+      "index": 118,
+      "section": "15",
+      "text": "Variety reported that Goth Kids 3 missed its intended air date,",
+      "start_sample": 13518240,
+      "end_sample": 13639440,
+      "wav_sha256": "d0499be5912828d859c454fde387382c13e4760ff52689982cc20a0181f22426"
+    },
+    {
+      "index": 119,
+      "section": "15",
+      "text": "and a repeat of Scott Tenorman Must Die filled the slot.",
+      "start_sample": 13641120,
+      "end_sample": 13738920,
+      "wav_sha256": "4354b541cee6ddae8b460526e51e6fbb2ecb78d86573e49f164c39460a1a58a9"
+    },
+    {
+      "index": 120,
+      "section": "15",
+      "text": "Even a show built to work at the last minute can run out of time.",
+      "start_sample": 13740600,
+      "end_sample": 13851000,
+      "wav_sha256": "d3ff6485e19740624711a2784148e80531c83b9b3fb4583096e4cbbaf2f6c788"
+    },
+    {
+      "index": 121,
+      "section": "outro",
+      "text": "Which of these did you already know, and which one sent you back",
+      "start_sample": 13861080,
+      "end_sample": 13963080,
+      "wav_sha256": "5b511bad66a56ca24028cc2946c737514d8437e500db9115433d33214da3aa19"
+    },
+    {
+      "index": 122,
+      "section": "outro",
+      "text": "to the episode guide?",
+      "start_sample": 13964760,
+      "end_sample": 14022360,
+      "wav_sha256": "23bf448271ace650b14b6b978c524a9b56e93597ea14d098995f19004cfbeee5"
+    },
+    {
+      "index": 123,
+      "section": "outro",
+      "text": "Tell us in the comments. For more carefully checked details,",
+      "start_sample": 14024040,
+      "end_sample": 14126040,
+      "wav_sha256": "b78cbc4d07498470d16820d93b5ab92635b38292a707e5212b3599f09967e54f"
+    },
+    {
+      "index": 124,
+      "section": "outro",
+      "text": "subscribe to LIN4CRE. And remember: a good secret deserves a source.",
+      "start_sample": 14127720,
+      "end_sample": 14284920,
+      "wav_sha256": "24bf7361324bd9f459ed4b9baac2852f8e79d691a56b6acf19e24f3d22853301"
+    }
+  ]
+}
