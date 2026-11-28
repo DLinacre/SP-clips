@@ -1,0 +1,281 @@
+{
+  "status": "UNCLEARED third-party reference stills, review only; no source episode independently played.",
+  "assets": {
+    "lab": {
+      "path": "production/episode-001/review-stills/lab.png",
+      "source_page": "https://reddit.com/r/southpark/comments/dm8jbs/spotted_an_alien_in_the_towel_in_the_background",
+      "label": "TOWELIE · 2001",
+      "scope": "Fan-posted photograph of a screen; proposed background detail; no release playback.",
+      "sha256": "c8db46f59482608c4c86230a25168bd68f9c954de3a6316844614e5e473d8d2d",
+      "rights": "NOT CLEARED",
+      "crop": [
+        0,
+        35,
+        640,
+        455
+      ]
+    },
+    "towelie": {
+      "path": "production/episode-001/review-stills/towelie.jpg",
+      "source_page": "https://southpark-online.nl/en/episodes/season-5/episode-8/towelie",
+      "label": "TOWELIE · 2001",
+      "scope": "Episode context, not the lab shot.",
+      "sha256": "efcd24221e932e1c300a7a3a5d14816ae7dcf51c2ae721b2acc4d8653f2d5a8b",
+      "rights": "NOT CLEARED"
+    },
+    "towelie-game": {
+      "path": "production/episode-001/review-stills/towelie-game.jpg",
+      "source_page": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/SouthParkS5E8Towelie",
+      "label": "TOWELIE · 2001",
+      "scope": "Episode context, not evidence for the script-only name.",
+      "sha256": "ecf0e208bba29c6b226d4d3799cc3f6195ef95e20d24b6c4cc38fb67313c5257",
+      "rights": "NOT CLEARED"
+    },
+    "gary": {
+      "path": "production/episode-001/review-stills/gary.jpg",
+      "source_page": "https://gifdb.com/gif/towelie-fighting-with-evil-towel-puyaz2u8vohxr8i0.html",
+      "label": "TOWELIE · 2001",
+      "scope": "Evil towel context; crew name is sourced to the studio guide, not an on-screen caption.",
+      "sha256": "1b52f48b7717fd52fcca1f521aeeaa0b4968275419383cf5e4b0c80522d27041",
+      "rights": "NOT CLEARED"
+    },
+    "limo": {
+      "path": "production/episode-001/review-stills/limo.png",
+      "source_page": "https://reddit.com/r/southpark/comments/bi0zk9/s02e13_cow_days_spotted_an_alien_driving_a_limo",
+      "label": "COW DAYS · 1998",
+      "scope": "Fan screenshot; the studio FAQ separately publishes an example still. Player controls cropped.",
+      "sha256": "29a68cdd4ae2ad886707b7074ba1bf0dc45be80a7714be396dc412d401ab3bfe",
+      "rights": "NOT CLEARED",
+      "crop": [
+        80,
+        30,
+        560,
+        310
+      ]
+    },
+    "cow": {
+      "path": "production/episode-001/review-stills/cow.jpg",
+      "source_page": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/SouthParkS2E13CowDays",
+      "label": "COW DAYS · 1998",
+      "scope": "Episode context, not the limousine detail.",
+      "sha256": "12125f687f1f5c7f819e4123d660fb74cd6bc7a6e6ec4e17a54d23a8d4940950",
+      "rights": "NOT CLEARED"
+    },
+    "celebrities": {
+      "path": "production/episode-001/review-stills/celebrities.jpg",
+      "source_page": "https://www.theguardian.com/media/mediamonkeyblog/2009/oct/09/south-park-dead-celebrities",
+      "label": "DEAD CELEBRITIES · 2009",
+      "scope": "Episode context only; not a verified shot of the reported Visitor.",
+      "sha256": "87e3f810f40870e0b424dd84ab21faf5ae862b7b5272edc2cb09324ad3955b30",
+      "rights": "NOT CLEARED"
+    },
+    "superfun": {
+      "path": "production/episode-001/review-stills/superfun.jpg",
+      "source_page": "https://southpark-online.nl/en/episodes/season-12/episode-7/super-fun-time",
+      "label": "SUPER FUN TIME · 2008",
+      "scope": "One of the first seven S12 episodes; context, not a verified contest-alien frame.",
+      "sha256": "44326ce9937a5d5f81265356d1a46844d76a416ec61fb7d8272cd244372a1b9f",
+      "rights": "NOT CLEARED"
+    },
+    "spooky": {
+      "path": "production/episode-001/review-stills/spooky.jpg",
+      "source_page": "https://www.reddit.com/r/TVDetails/comments/6rcqrn/in_the_south_park_episode_spookyfish_whenever/",
+      "label": "SPOOKYFISH · 1998",
+      "scope": "Public screenshot of the double and visible seam; exact release and timecode unverified.",
+      "sha256": "0f09e9c3b1d82aab239c29ae313816f2e747d4975dd2452d7ace7f9ffc0bf3cf",
+      "rights": "NOT CLEARED"
+    },
+    "spooky-close": {
+      "path": "production/episode-001/review-stills/spooky-close.jpg",
+      "source_page": "https://southpark-online.nl/en/episodes/season-2/episode-15/spookyfish",
+      "label": "SPOOKYFISH · 1998",
+      "scope": "Episode context: Cartman and his double.",
+      "sha256": "2a83321e1fede93a1bd194e69037657f5d78c6ad2ccf9e2b884fed8196a8f0bd",
+      "rights": "NOT CLEARED"
+    },
+    "pilot": {
+      "path": "production/episode-001/review-stills/pilot.png",
+      "source_page": "https://aiptcomics.com/2021/03/24/south-park-guide-season-1-episode-1/",
+      "label": "THE PILOT · 1997",
+      "scope": "Context from the pilot; the image itself does not establish the production method.",
+      "sha256": "888f2903ce9793fffe062c337332db0a4597a248f2cfbc4dd83ea621e32a5407",
+      "rights": "NOT CLEARED"
+    },
+    "elephant": {
+      "path": "production/episode-001/review-stills/elephant.jpg",
+      "source_page": "https://www.imdb.com/title/tt0705894/",
+      "label": "AN ELEPHANT MAKES LOVE TO A PIG · 1997",
+      "scope": "Episode context and Fluffy; not claimed to show the reused cafeteria scene.",
+      "sha256": "86859e0fcb29071011c12d7ccece4fe819cda146e395a08132089b2b3a05d7f2",
+      "rights": "NOT CLEARED"
+    },
+    "elephant-group": {
+      "path": "production/episode-001/review-stills/elephant-group.jpg",
+      "source_page": "https://aiptcomics.com/2021/04/28/south-park-guide-season-1-episode-5/",
+      "label": "AN ELEPHANT MAKES LOVE TO A PIG · 1997",
+      "scope": "Episode context, not the reused cafeteria scene.",
+      "sha256": "7b25a1472b8ad02d912cfd52c5a0d8e22d3e0cbe605f2cb5f4df7d05c099ca87",
+      "rights": "NOT CLEARED"
+    },
+    "shelley": {
+      "path": "production/episode-001/review-stills/shelley.jpg",
+      "source_page": "https://southpark-online.nl/en/clip/i-love-you-shelly",
+      "label": "SHELLEY · EPISODE CONTEXT",
+      "scope": "Image of Shelley; not the deleted fire gag or verified puddle.",
+      "sha256": "dba88cdc5ff8c3a11ddb9f6fa47d063da37896ff3a4c58df848656c843e38d2a",
+      "rights": "NOT CLEARED"
+    },
+    "tweek-vs": {
+      "path": "production/episode-001/review-stills/tweek-vs.jpg",
+      "source_page": "https://tvmaze.com/episodes/7954/south-park-3x05-tweek-vs-craig",
+      "label": "TWEEK VS. CRAIG · 1999",
+      "scope": "Episode context; catalogue numbering varies.",
+      "sha256": "16f89320bcc4b00cb2498360233ce40b99ffc836a80ae597c8735b235ecc810a",
+      "rights": "NOT CLEARED"
+    },
+    "tweek-fight": {
+      "path": "production/episode-001/review-stills/tweek-fight.jpg",
+      "source_page": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/SouthParkS3E5TweekVsCraig",
+      "label": "TWEEK VS. CRAIG · 1999",
+      "scope": "Episode context; catalogue numbering varies.",
+      "sha256": "2c7da65e2b23a0dde80c77faef856c7e6a71765f054bd367f008755f1da4d023",
+      "rights": "NOT CLEARED"
+    },
+    "tweek-x": {
+      "path": "production/episode-001/review-stills/tweek-x.jpg",
+      "source_page": "https://www.imdb.com/title/tt5113838/",
+      "label": "TWEEK X CRAIG · 2015",
+      "scope": "Episode context; not a verified reconciliation frame.",
+      "sha256": "626f1eb5979fbc8efd14ee87fd7beb735484e1bf9cbbae969543c956e0b6bfa2",
+      "rights": "NOT CLEARED"
+    },
+    "tolkien-gym": {
+      "path": "production/episode-001/review-stills/tolkien-gym.jpg",
+      "source_page": "https://www.imdb.com/title/tt17940992/",
+      "label": "THE BIG FIX · 2022",
+      "scope": "Episode context; the name revision is sourced separately.",
+      "sha256": "284a18e5f89f2638546129b69fd3861c03238eeb247995e9e16d8c0fa0f27066",
+      "rights": "NOT CLEARED"
+    },
+    "tolkien-stan": {
+      "path": "production/episode-001/review-stills/tolkien-stan.jpg",
+      "source_page": "https://www.imdb.com/title/tt17940992/characters/nm0063872",
+      "label": "THE BIG FIX · 2022",
+      "scope": "Episode context; the revision is sourced separately.",
+      "sha256": "857a741ab8424b89a108789e8637016da5064fbfcaeb0b928f38023432a1bc90",
+      "rights": "NOT CLEARED"
+    },
+    "tolkien-book": {
+      "path": "production/episode-001/review-stills/tolkien-book.jpg",
+      "source_page": "https://www.imdb.com/title/tt17940992/",
+      "label": "THE BIG FIX · 2022",
+      "scope": "Episode context; the revision is sourced separately.",
+      "sha256": "219d529f32f1e9df1bb57e14b295dc29df91a8fdd14e8eeb5d36f91e269d0483",
+      "rights": "NOT CLEARED"
+    },
+    "kenny-baby": {
+      "path": "production/episode-001/review-stills/kenny-baby.jpg",
+      "source_page": "https://southpark.cc.com/news/cflsfq/fan-question-what-was-that-episode-with-baby-kenny",
+      "label": "CARTMAN JOINS NAMBLA · 2000",
+      "scope": "Studio FAQ still of the baby; no source-release timecode checked.",
+      "sha256": "4ffdbf7d4cb91db73aa213c1e5484829aa5f88c0e2ddeb6d0fa063d2adca9c2b",
+      "rights": "NOT CLEARED"
+    },
+    "mysterion": {
+      "path": "production/episode-001/review-stills/mysterion.jpg",
+      "source_page": "https://southpark-online.nl/en/episodes/season-14/episode-12/mysterion-rises",
+      "label": "MYSTERION RISES · 2010",
+      "scope": "Episode context; does not independently verify the continuity claim.",
+      "sha256": "1440a0f92b32a05bac48a6d17c1e7796632a9cd788913237a1d7c7cc3e4bee7b",
+      "rights": "NOT CLEARED"
+    },
+    "mysterion-2": {
+      "path": "production/episode-001/review-stills/mysterion-2.jpg",
+      "source_page": "https://southpark-online.nl/en/episodes/season-14/episode-12/mysterion-rises",
+      "label": "MYSTERION RISES · 2010",
+      "scope": "Episode context; not independently verified playback.",
+      "sha256": "8d652c62b6335c920182a2661a0cbc96cce2059acee3099556d5048a71d65155",
+      "rights": "NOT CLEARED"
+    },
+    "cartmanland": {
+      "path": "production/episode-001/review-stills/cartmanland.jpg",
+      "source_page": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/SouthParkS5E6Cartmanland",
+      "label": "CARTMANLAND · 2001",
+      "scope": "Episode context; not the exact dialogue shot.",
+      "sha256": "be8ca35e86a7bf151ae14d38f7d90c9ac9dd8d33fb1da31dca965a31f7662da2",
+      "rights": "NOT CLEARED"
+    },
+    "tenorman": {
+      "path": "production/episode-001/review-stills/tenorman.jpg",
+      "source_page": "https://screenrant.com/south-park-eric-cartman-killed-scott-tenorman-evil-impact/",
+      "label": "SCOTT TENORMAN MUST DIE · 2001",
+      "scope": "Episode context. It is not a frame from restricted episode 201.",
+      "sha256": "10bd9489e11277e7a0861750f33402f6d256648d2ce4c914fbffa1946efea6ab",
+      "rights": "NOT CLEARED"
+    },
+    "chili": {
+      "path": "production/episode-001/review-stills/chili.jpg",
+      "source_page": "https://screenrant.com/south-park-eric-cartman-killed-scott-tenorman-evil-impact/",
+      "label": "SCOTT TENORMAN MUST DIE · 2001",
+      "scope": "Episode context. The parentage reveal comes from 201 and studio FAQ.",
+      "sha256": "fa35e809bd2201e55a76c2a112b0fac32ac3f203bbef95153a67a31d63400c6d",
+      "rights": "NOT CLEARED"
+    },
+    "tenorman2": {
+      "path": "production/episode-001/review-stills/tenorman2.jpg",
+      "source_page": "https://screenrant.com/south-park-eric-cartman-killed-scott-tenorman-evil-impact/",
+      "label": "SCOTT TENORMAN MUST DIE · 2001",
+      "scope": "Episode context; not restricted episode 201.",
+      "sha256": "c9dcd32dbd363c57af6a896d90d58a8440f6998e251cb9aaa9da6262c80333e9",
+      "rights": "NOT CLEARED"
+    },
+    "goth": {
+      "path": "production/episode-001/review-stills/goth.jpg",
+      "source_page": "https://www.paramountplus.com/shows/video/v8JXJ9hpsJCT7an7A_onz0ED41_1IDNR/",
+      "label": "GOTH KIDS 3 · 2013",
+      "scope": "Episode context; the production outage is supported by trade reporting.",
+      "sha256": "0ed8b0c8d3231d3b3349afae4d603c8055fe12a970d4f08cd461654fc5bb1b94",
+      "rights": "NOT CLEARED"
+    },
+    "family-mum": {
+      "path": "production/episode-001/review-stills/family-mum.jpg",
+      "source_page": "https://tenor.com/view/middle-finger-craig-tucker-laura-tucker-thomas-tucker-tucker-sister-gif-21551549",
+      "label": "TWEEK VS. CRAIG · 1999",
+      "scope": "Single frame 11 from a fan-posted GIF of the Tucker family; edition and source timecode not verified.",
+      "sha256": "8ef6b7d064daf26df00dda7fe750c4fc38f22b7c422867e872a34f897ed90e3e",
+      "rights": "NOT CLEARED"
+    },
+    "family-dad": {
+      "path": "production/episode-001/review-stills/family-dad.jpg",
+      "source_page": "https://tenor.com/view/middle-finger-craig-tucker-laura-tucker-thomas-tucker-tucker-sister-gif-21551549",
+      "label": "TWEEK VS. CRAIG · 1999",
+      "scope": "Single frame 22 from a fan-posted GIF of the Tucker family; edition and source timecode not verified.",
+      "sha256": "7ffec5dadfb83cc78dd6a8ca63e0fee02c5596ff418788a3d0949c9d94114670",
+      "rights": "NOT CLEARED"
+    },
+    "family-sister": {
+      "path": "production/episode-001/review-stills/family-sister.jpg",
+      "source_page": "https://tenor.com/view/middle-finger-craig-tucker-laura-tucker-thomas-tucker-tucker-sister-gif-21551549",
+      "label": "TWEEK VS. CRAIG · 1999",
+      "scope": "Single frame 44 from a fan-posted GIF of the Tucker family; edition and source timecode not verified.",
+      "sha256": "fef142278b49ebbbe303c14dd4d3b889d305cb27b75a005a4e10a976b5335087",
+      "rights": "NOT CLEARED"
+    },
+    "family-craig": {
+      "path": "production/episode-001/review-stills/family-craig.jpg",
+      "source_page": "https://tenor.com/view/middle-finger-craig-tucker-laura-tucker-thomas-tucker-tucker-sister-gif-21551549",
+      "label": "TWEEK VS. CRAIG · 1999",
+      "scope": "Single frame 55 from a fan-posted GIF of the Tucker family; edition and source timecode not verified.",
+      "sha256": "22cb87d0522471187711b5b257b5013ffa3860941326eb2a0b01a30b6f332097",
+      "rights": "NOT CLEARED"
+    },
+    "tweek-hands": {
+      "path": "production/episode-001/review-stills/tweek-hands.jpg",
+      "source_page": "https://tenor.com/view/south-park-tweek-holding-hands-gif-5412559",
+      "label": "TWEEK + CRAIG · CONTEXT",
+      "scope": "Single still from a fan-posted GIF; episode/time of this image not independently verified and not presented as the reconciliation moment.",
+      "sha256": "48b20eb0e16b5206a5d292f01511b2d3024f4e0d768fbe8ea1161586da4c4c72",
+      "rights": "NOT CLEARED"
+    }
+  }
+}

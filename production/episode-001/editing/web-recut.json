@@ -1,0 +1,97 @@
+{
+  "edition": "2026 stills-and-motion review recut",
+  "speed": 1.12,
+  "section_gap_seconds": 0.42,
+  "removed_cues": [9, 10, 16, 17, 78, 79],
+  "removed_cues_note": "Remove production-process asides from the public-facing narration. The documentary and rights limitations remain on the review page and in the still register. Episode-numbering differences remain in the source notes.",
+  "max_shot_seconds": 2.8,
+  "visuals": [
+    {"cue": 0, "title": "A HIDDEN / VISITOR", "assets": ["lab"]},
+    {"cue": 1, "title": "A DEATH / THAT WON'T STICK", "assets": ["kenny-baby", "mysterion"]},
+    {"cue": 2, "title": "ONE DARK / FAMILY SECRET", "assets": ["tenorman", "chili"]},
+    {"cue": 3, "title": "15 SOUTH PARK / SECRETS", "assets": ["spooky", "tweek-x", "tolkien-stan"]},
+
+    {"cue": 4, "title": "THE LAB / VISITOR", "assets": ["towelie", "lab"]},
+    {"cue": 5, "title": "HIDDEN ON / A TOWEL", "assets": ["lab"], "note": "FAN-POSTED REFERENCE IMAGE"},
+    {"cue": 7, "title": "LOOK BEHIND / THE COMMANDER", "assets": ["lab"], "note": "FAN-POSTED REFERENCE IMAGE"},
+
+    {"cue": 11, "title": "THE LIMO / DRIVER", "assets": ["limo"], "note": "FAN-POSTED LIMO REFERENCE"},
+    {"cue": 12, "title": "EASY TO / MISS", "assets": ["cow"], "note": "EPISODE CONTEXT"},
+    {"cue": 13, "title": "LOOK / CLOSER", "assets": ["limo"], "note": "FAN-POSTED LIMO REFERENCE"},
+    {"cue": 14, "title": "THE STUDIO / POINTS IT OUT", "assets": ["limo"], "note": "FAN-POSTED LIMO REFERENCE"},
+    {"cue": 15, "title": "ANOTHER / PAGEANT CLUE", "assets": ["celebrities"], "note": "EPISODE CONTEXT, NOT THE VISITOR FRAME"},
+
+    {"cue": 18, "title": "NOT IN / EVERY EPISODE", "assets": ["pilot", "limo"]},
+    {"cue": 19, "title": "2008: THE FIRST / SEVEN EPISODES", "assets": ["superfun"], "note": "S12 EPISODE CONTEXT"},
+    {"cue": 21, "title": "2009: A DIFFERENT / CONTEST", "assets": []},
+    {"cue": 22, "title": "BROADCAST / VS WEBSITE", "assets": []},
+    {"cue": 23, "title": "RULES CHANGED / BY RELEASE", "assets": []},
+
+    {"cue": 26, "title": "THE EVIL / TOWEL", "assets": ["gary", "towelie"]},
+    {"cue": 27, "title": "HIS SCRIPT NAME / WAS GARY", "assets": ["gary"]},
+    {"cue": 30, "title": "CREW NAME / NOT DIALOGUE", "assets": ["gary"]},
+    {"cue": 32, "title": "A CHARACTER / BUILT AS A JOKE", "assets": ["towelie-game", "towelie"]},
+
+    {"cue": 34, "title": "CARTMAN / MEETS CARTMAN", "assets": ["spooky", "spooky-close"]},
+    {"cue": 35, "title": "A DELIBERATE / SEAM", "assets": ["spooky"]},
+    {"cue": 37, "title": "AN OLD FILM / TRICK", "assets": ["spooky", "spooky-close"]},
+    {"cue": 39, "title": "THE MISTAKE / IS THE JOKE", "assets": ["spooky"]},
+
+    {"cue": 41, "title": "THE PAPER / PILOT", "assets": ["pilot"]},
+    {"cue": 43, "title": "REAL PAPER / IN 1997", "assets": ["pilot"]},
+    {"cue": 45, "title": "PAPER TEXTURE / GOES DIGITAL", "assets": ["pilot", "towelie"]},
+    {"cue": 46, "title": "STILL IN USE / AS OF 2013", "assets": ["towelie", "pilot"]},
+
+    {"cue": 49, "title": "A SCENE / SAVED", "assets": ["pilot", "elephant-group"]},
+    {"cue": 50, "title": "MADE FOR THE PILOT / CUT FOR TIME", "assets": ["pilot"], "note": "EPISODE CONTEXT, NOT THE CAFETERIA SCENE"},
+    {"cue": 52, "title": "REUSED IN / EPISODE FIVE", "assets": ["elephant", "elephant-group"], "note": "EPISODE CONTEXT, NOT THE CAFETERIA SCENE"},
+    {"cue": 54, "title": "ONE SCENE / NOT THE WHOLE EPISODE", "assets": ["elephant-group"], "note": "EPISODE CONTEXT"},
+
+    {"cue": 56, "title": "SHELLEY'S / CUT GAG", "assets": ["shelley"], "note": "EPISODE CONTEXT, NOT THE DELETED SCENE"},
+    {"cue": 58, "title": "THE NETWORK / OBJECTED", "assets": ["shelley"], "note": "EPISODE CONTEXT, NOT THE DELETED SCENE"},
+    {"cue": 61, "title": "A TRACE? / THE GUIDE SAYS SO", "assets": ["shelley"], "note": "NOT THE ALLEGED PUDDLE"},
+    {"cue": 62, "title": "THE SCENE / WAS NOT CHECKED", "assets": ["shelley"], "note": "NOT THE ALLEGED PUDDLE"},
+
+    {"cue": 64, "title": "CARTMAN'S / OTHER PET", "assets": ["elephant"]},
+    {"cue": 66, "title": "MEET / FLUFFY", "assets": ["elephant"], "note": "1997 DEBUT IMAGE"},
+    {"cue": 67, "title": "A LATER / GUIDE LISTING", "assets": ["elephant"], "note": "1997 DEBUT IMAGE · LATER FRAME NOT CHECKED"},
+    {"cue": 69, "title": "A RETURN / NOT A VERIFIED FRAME", "assets": ["elephant"], "note": "1997 DEBUT IMAGE · LATER FRAME NOT CHECKED"},
+
+    {"cue": 72, "title": "CRAIG'S / FAMILY TRADITION", "assets": ["family-craig", "tweek-vs"]},
+    {"cue": 73, "title": "IT RUNS / IN THE FAMILY", "assets": ["family-mum", "family-dad", "family-sister", "family-craig"]},
+    {"cue": 75, "title": "LIKE PARENTS / LIKE CRAIG", "assets": ["family-dad", "family-mum", "family-sister", "family-craig"]},
+
+    {"cue": 80, "title": "FROM A FIGHT / TO SOMETHING ELSE", "assets": ["tweek-vs", "tweek-fight"]},
+    {"cue": 81, "title": "1999 / VERSUS", "assets": ["tweek-fight", "tweek-vs"]},
+    {"cue": 82, "title": "2015 / TWEEK X CRAIG", "assets": ["tweek-x"]},
+    {"cue": 84, "title": "BREAKUP / AND RECONCILIATION", "assets": ["tweek-x", "tweek-hands"], "note": "CONTEXT IMAGES · EXACT MOMENT NOT VERIFIED"},
+    {"cue": 86, "title": "A CHANGE / NOT A SECRET TIMELINE", "assets": ["tweek-x", "tweek-vs"]},
+
+    {"cue": 88, "title": "TOKEN / OR TOLKIEN?", "assets": ["tolkien-stan", "tolkien-gym"]},
+    {"cue": 90, "title": "THE BIG FIX / 2022", "assets": ["tolkien-book", "tolkien-stan"]},
+    {"cue": 92, "title": "THE WEBSITE / CHANGED", "assets": ["tolkien-stan"]},
+    {"cue": 94, "title": "A REAL-WORLD / REVISION", "assets": ["tolkien-gym", "tolkien-book"]},
+
+    {"cue": 96, "title": "KENNY'S / IMPOSSIBLE RETURNS", "assets": ["mysterion", "kenny-baby"]},
+    {"cue": 97, "title": "A NEW / KENNY", "assets": ["kenny-baby"]},
+    {"cue": 98, "title": "THE MYSTERION / CONNECTION", "assets": ["mysterion", "mysterion-2"]},
+    {"cue": 100, "title": "THEY DON'T / REMEMBER?", "assets": ["mysterion", "mysterion-2"]},
+    {"cue": 102, "title": "CARTMANLAND / THE EXCEPTION", "assets": ["cartmanland"], "note": "EPISODE CONTEXT · NOT THE DIALOGUE FRAME"},
+
+    {"cue": 104, "title": "CARTMAN'S / DARKEST CONNECTION", "assets": ["tenorman", "chili"]},
+    {"cue": 105, "title": "SCOTT TENORMAN / MUST DIE", "assets": ["tenorman", "tenorman2"]},
+    {"cue": 106, "title": "THE CHILI / REVENGE", "assets": ["chili", "tenorman"]},
+    {"cue": 107, "title": "2010 / THE FAMILY REVEAL", "assets": ["tenorman2", "tenorman"], "note": "2001 EPISODE IMAGES · 2010 REVEAL"},
+    {"cue": 109, "title": "A RETCON / NOT THE SHOOTER", "assets": ["tenorman", "chili"], "note": "2001 EPISODE IMAGES · 2010 REVEAL"},
+
+    {"cue": 112, "title": "THE SECRET / BEHIND THE SHOW", "assets": ["superfun"]},
+    {"cue": 114, "title": "SIX DAYS / TO AIR", "assets": ["superfun"]},
+    {"cue": 117, "title": "2013 / POWER OUTAGE", "assets": []},
+    {"cue": 118, "title": "THE DEADLINE / WAS MISSED", "assets": ["goth"]},
+    {"cue": 119, "title": "THE REPEAT / THAT FILLED THE SLOT", "assets": ["tenorman", "chili"]},
+    {"cue": 120, "title": "EVEN SOUTH PARK / RAN OUT OF TIME", "assets": ["goth", "superfun"]},
+
+    {"cue": 121, "title": "WHICH ONE / DID YOU SPOT?", "assets": ["spooky", "tweek-x", "lab"]},
+    {"cue": 123, "title": "KEEP / LOOKING", "assets": ["towelie", "tolkien-stan", "mysterion"]}
+  ]
+}

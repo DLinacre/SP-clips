@@ -5,6 +5,7 @@ This checks structure, cross-references, timing and local links. It is not a
 fact-check, a source-availability test, or a copyright/clearance decision.
 """
 from collections import Counter
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -299,11 +300,28 @@ for path in [ROOT / "README.md", *sorted((ROOT / "research").glob("*.md")), *sor
         if relative:
             require((path.parent / relative).exists(), f"{path.relative_to(ROOT)}: broken local link {target}")
 
-# The original research snapshot was text-only. Episode 001 now also has
-# explicitly named, original production assets. This narrow path allowlist
-# catches accidental additions; it does NOT establish media provenance/rights.
-# In particular, do not put episode footage or third-party stills in these paths.
+# The original research snapshot was text-only. The older master has original
+# assets; the newer web review explicitly includes third-party, uncleared stills.
+# Allow only paths listed in the still manifest (with hashes and rights status),
+# plus the derived web poster and bundled licensed font. This checks the register,
+# not authenticity, legal permission or source-episode playback.
 episode_dir = ROOT / "production/episode-001"
+registered_stills = set()
+still_manifest = load("production/episode-001/review-stills/stills.json")
+still_assets = still_manifest.get("assets")
+require(isinstance(still_assets, dict) and bool(still_assets), "missing web review still register")
+if isinstance(still_assets, dict):
+    for name, item in still_assets.items():
+        if not isinstance(item, dict) or not isinstance(item.get("path"), str):
+            errors.append(f"{name}: malformed still entry")
+            continue
+        path = (ROOT / item["path"]).resolve()
+        valid_path = path.is_relative_to((episode_dir / "review-stills").resolve()) and path.suffix.lower() in {".png", ".jpg", ".jpeg"} and path.is_file()
+        require(valid_path, f"{name}: invalid still path")
+        if valid_path:
+            registered_stills.add(path)
+            require(hashlib.sha256(path.read_bytes()).hexdigest() == item.get("sha256"), f"{name}: still hash mismatch")
+        require(item.get("rights") == "NOT CLEARED" and https_url(item.get("source_page")) and nonempty(item.get("scope")), f"{name}: missing still source/scope/uncleared status")
 root_production_text = {"episode-001-voiceover.txt", "episode-001-footage-list.csv"}
 for directory in ("data", "research", "production"):
     for path in (ROOT / directory).rglob("*"):
@@ -315,8 +333,9 @@ for directory in ("data", "research", "production"):
         if episode_dir in path.parents:
             relative = path.relative_to(episode_dir).as_posix()
             allowed = allowed or path.suffix in {".txt", ".csv", ".srt"}
-            allowed = allowed or relative in {"graphics/thumbnail.png", "publishing/thumbnail.png", "audio/narration.mp3", "audio/underscore-and-cues.mp3", "export/episode-001-review-cut.mp4"}
+            allowed = allowed or relative in {"graphics/thumbnail.png", "publishing/thumbnail.png", "audio/narration.mp3", "audio/underscore-and-cues.mp3", "export/episode-001-review-cut.mp4", "graphics/web-review-poster.jpg", "graphics/fonts/DejaVuSans-Bold.ttf"}
             allowed = allowed or bool(re.fullmatch(r"graphics/cards/(?:hook|outro|\d{2})-[123]\.png", relative))
+            allowed = allowed or path.resolve() in registered_stills
         require(allowed, f"unexpected non-text/media file: {path.relative_to(ROOT)}")
 
 if errors:

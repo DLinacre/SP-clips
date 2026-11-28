@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Build the Episode 001 static review site from the committed production assets.
+"""Build the Episode 001 720p screening site and faster stills-and-motion recut.
 
-The web video is a separate 720p transcode of the committed MP3 tracks and
-original graphic cards. It is not the original 1080p review master. Captions
-are a selectable WebVTT track rather than burned into this web transcode.
-No episode footage or model download is needed.
+The web cut is separate from the original 1080p, original-graphics master.
+It uses committed, UNCLEARED third-party reference stills, selected phrase edits,
+1.12x time-stretched synthetic narration, original music/SFX and selectable
+captions. No source-episode audio or moving clips are included. It is a review,
+not a rights-cleared or independently verified publication master.
 """
 from __future__ import annotations
 
@@ -17,6 +18,8 @@ import shutil
 import subprocess
 import tempfile
 from pathlib import Path
+
+import review_recut as recut
 
 ROOT = Path(__file__).resolve().parents[1]
 EPISODE = ROOT / "production/episode-001"
@@ -38,6 +41,7 @@ def ffmpeg_binary() -> str:
 
 
 def load_inputs() -> tuple[dict, list[dict], dict]:
+    """Validate the untouched original timeline before conforming the new cut."""
     timing = json.loads((EPISODE / "audio/timing.json").read_text(encoding="utf-8"))
     shots = json.loads((EPISODE / "editing/shot-manifest.json").read_text(encoding="utf-8"))
     video = json.loads((ROOT / "data/episode-001-video.json").read_text(encoding="utf-8"))
@@ -68,7 +72,6 @@ def load_inputs() -> tuple[dict, list[dict], dict]:
 
 
 def webvtt(srt: str) -> str:
-    """Convert the package's simple phrase-level SRT cues to valid WebVTT."""
     text = re.sub(r"(\d{2}:\d{2}:\d{2}),(\d{3})", r"\1.\2", srt.strip())
     return "WEBVTT\n\n" + text + "\n"
 
@@ -92,7 +95,7 @@ def chapter_markup(chapters: list[dict]) -> str:
     return "\n".join(rows)
 
 
-def prepare_site(video: dict) -> None:
+def prepare_site(timeline: dict, stills: dict) -> None:
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     shutil.copytree(ROOT / "web", OUTPUT)
@@ -100,53 +103,87 @@ def prepare_site(video: dict) -> None:
     docs = OUTPUT / "docs"
     media.mkdir()
     docs.mkdir()
-    shutil.copy2(EPISODE / "graphics/thumbnail.png", media / "poster.png")
-    srt = (EPISODE / "captions/captions.srt").read_text(encoding="utf-8")
+    shutil.copy2(EPISODE / "graphics/web-review-poster.jpg", media / "poster.jpg")
+    srt = recut.captions(timeline)
     (media / "captions.srt").write_text(srt, encoding="utf-8")
     (media / "captions.vtt").write_text(webvtt(srt), encoding="utf-8")
     shutil.copy2(EPISODE / "research/sources.md", docs / "sources.md")
-    shutil.copy2(EPISODE / "script/voiceover.txt", docs / "voiceover.txt")
-    shutil.copy2(EPISODE / "editing/qc-report.md", docs / "original-qc-report.md")
+    (docs / "voiceover.txt").write_text(recut.spoken_text(timeline), encoding="utf-8")
+    (docs / "image-credits.md").write_text(recut.image_credits(stills), encoding="utf-8")
+    shutil.copy2(EPISODE / "editing/web-review-qc.md", docs / "review-qc.md")
     index = OUTPUT / "index.html"
     page = index.read_text(encoding="utf-8")
-    marker = "<!-- CHAPTERS -->"
-    if page.count(marker) != 1:
-        raise ValueError("The web page must contain exactly one chapter marker")
-    index.write_text(page.replace(marker, chapter_markup(video["chapters"])), encoding="utf-8")
+    if page.count("<!-- CHAPTERS -->") != 1 or page.count("<!-- RUNTIME -->") != 1:
+        raise ValueError("The web page must contain exactly one chapter and runtime marker")
+    seconds = round(timeline["duration"])
+    minutes, seconds = divmod(seconds, 60)
+    page = page.replace("<!-- CHAPTERS -->", chapter_markup(timeline["chapters"]))
+    page = page.replace("<!-- RUNTIME -->", f"{minutes:02}:{seconds:02}")
+    index.write_text(page, encoding="utf-8")
 
 
-def render_video(output: Path, timing: dict, shots: list[dict], duration: float) -> None:
+def audio_filters(runs: list[dict], speed: float) -> str:
+    filters = []
+    for stream, name in ((1, "v"), (2, "b")):
+        outputs = []
+        for i, run in enumerate(runs):
+            out = f"{name}{i}"
+            # Input MP3s use 48 kHz; times come from the original 24 kHz
+            # sample-derived cue manifest. apad inserts a clean edit pause.
+            pause = f",apad=pad_dur={run['pause']:.6f}" if run["pause"] else ""
+            filters.append(f"[{stream}:a]atrim=start={run['start']:.9f}:end={run['end']:.9f},asetpts=PTS-STARTPTS{pause}[{out}]")
+            outputs.append(f"[{out}]")
+        filters.append("".join(outputs) + f"concat=n={len(runs)}:v=0:a=1,atempo={speed:.4f}[{name}]")
+    filters.append("[v][b][3:a]amix=inputs=3:duration=longest:dropout_transition=0:normalize=0,"
+                   "alimiter=limit=0.89:attack=5:release=50[mix]")
+    return ";".join(filters)
+
+
+def render_video(output: Path, timeline: dict, config: dict, stills: dict, duration: float) -> None:
     output.parent.mkdir(parents=True, exist_ok=True)
-    rate = timing["sample_rate"]
-    with tempfile.TemporaryDirectory(prefix="lin4cre-web-") as temp:
-        concat = Path(temp) / "cards.ffconcat"
+    with tempfile.TemporaryDirectory(prefix="lin4cre-recut-") as temp:
+        directory = Path(temp)
+        concat = directory / "shots.ffconcat"
         lines = ["ffconcat version 1.0"]
-        for shot in shots:
-            path = str((ROOT / shot["image"]).resolve()).replace("'", "'\\''")
-            lines += [f"file '{path}'", "option framerate 30", f'duration {(shot["end_sample"] - shot["start_sample"]) / rate:.9f}']
-        lines += [f"file '{path}'", "option framerate 30"]
+        last_path = None
+        count = 0
+        for shot in timeline["shots"]:
+            if shot["start"] >= duration:
+                break
+            path = directory / f"shot-{count:04}.jpg"
+            recut.draw_shot(shot, stills, shot["start"] / timeline["duration"]).save(path, quality=90, subsampling=0)
+            last_path = path
+            escaped = str(path).replace("'", "'\\''")
+            seconds = min(shot["end"], duration) - shot["start"]
+            lines += [f"file '{escaped}'", "option framerate 30", f"duration {seconds:.9f}"]
+            count += 1
+        if last_path is None:
+            raise ValueError("No visual shots to render")
+        escaped = str(last_path).replace("'", "'\\''")
+        lines += [f"file '{escaped}'", "option framerate 30"]
         concat.write_text("\n".join(lines) + "\n", encoding="utf-8")
-        # The narration MP3 has already been filtered/normalized in the package.
-        # The web render mixes it with the committed, original underscore. It
-        # intentionally does not claim to be byte-identical to the WAV-based master.
-        audio = "[1:a][2:a]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.89:attack=5:release=50[mix]"
+        rhythm = directory / "rhythm.wav"
+        recut.write_rhythm(rhythm, duration)
         visual = (
-            "scale=1280:720:flags=lanczos,fps=30,"
-            "zoompan=z='1.02+0.018*sin(on/260)':"
-            "x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1280x720:fps=30,format=yuv420p"
+            "fps=30,zoompan=z='1.02+0.032*abs(sin(on/85))':"
+            "x='(iw-iw/zoom)*(0.5+0.12*sin(on/110))':"
+            "y='(ih-ih/zoom)*(0.5+0.12*cos(on/130))':"
+            "d=1:s=1280x720:fps=30,format=yuv420p"
         )
         cmd = [
-            ffmpeg_binary(), "-hide_banner", "-loglevel", "warning", "-y",
+            ffmpeg_binary(), "-hide_banner", "-loglevel", "error", "-y",
             "-f", "concat", "-safe", "0", "-i", str(concat),
             "-i", str(EPISODE / "audio/narration.mp3"),
             "-i", str(EPISODE / "audio/underscore-and-cues.mp3"),
-            "-filter_complex", audio, "-vf", visual, "-map", "0:v:0", "-map", "[mix]",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "27", "-pix_fmt", "yuv420p", "-r", "30",
+            "-i", str(rhythm),
+            "-filter_complex", audio_filters(timeline["runs"], config["speed"]),
+            "-vf", visual, "-map", "0:v:0", "-map", "[mix]",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "25", "-pix_fmt", "yuv420p", "-r", "30", "-threads", "4",
             "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
-            "-metadata", "title=LIN4CRE Episode 001 - 720p Web Review",
-            "-movflags", "+faststart", "-t", f"{duration:.3f}", str(output),
+            "-metadata", "title=LIN4CRE Episode 001 - Stills and Motion Web Review",
+            "-movflags", "+faststart", "-t", f"{duration:.6f}", str(output),
         ]
-        print("Rendering web review:", " ".join(cmd), flush=True)
+        print(f"Rendering {duration:.2f}s with {count} cuts and {config['speed']:.2f}x narration", flush=True)
         subprocess.run(cmd, check=True)
     print(f"Wrote {output.relative_to(ROOT)} ({output.stat().st_size:,} bytes)", flush=True)
 
@@ -155,15 +192,17 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sample-seconds", type=float, help="Render a short local smoke test instead of the full site")
     args = parser.parse_args()
-    timing, shots, video = load_inputs()
-    full_duration = timing["duration_samples"] / timing["sample_rate"]
+    timing, _, video = load_inputs()
+    config, stills = recut.load_recut(timing)
+    timeline = recut.conform(timing, video, config)
+    full_duration = timeline["duration"]
     if args.sample_seconds is not None:
         if not 0 < args.sample_seconds <= full_duration:
-            parser.error("--sample-seconds must be positive and within the episode")
-        render_video(ROOT / ".cache/episode-001-web-sample.mp4", timing, shots, args.sample_seconds)
+            parser.error("--sample-seconds must be positive and within the recut")
+        render_video(ROOT / ".cache/episode-001-web-sample.mp4", timeline, config, stills, args.sample_seconds)
     else:
-        prepare_site(video)
-        render_video(OUTPUT / "media" / VIDEO_NAME, timing, shots, full_duration)
+        prepare_site(timeline, stills)
+        render_video(OUTPUT / "media" / VIDEO_NAME, timeline, config, stills, full_duration)
 
 
 if __name__ == "__main__":

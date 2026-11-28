@@ -1,6 +1,6 @@
 # Episode 001 — review-cut QC
 
-**Checked:** 2026-11-28, Linux x86-64. **Status: PARTIALLY COMPLETE — review cut, not a publication master.** Automated checks are not an editorial, accessibility or copyright approval.
+**Historical report for the earlier original-graphics 1080p master, not the newer web recut.** Checked 2026-11-28, Linux x86-64. **Status: PARTIALLY COMPLETE — review cut, not a publication master.** The separately revised web cut includes uncleared episode stills; see `web-review-qc.md`. Automated checks are not an editorial, accessibility or copyright approval.
 
 ## Research and rights
 
